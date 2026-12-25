@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Syed Ikram Ali | Senior Software Developer</title>
 <meta name="description" content="Syed Ikram Ali, Senior Software Developer with 10+ years in C#, .NET, Azure and healthcare integration.">
 <meta name="author" content="Syed Ikram Ali">
@@ -11,72 +11,86 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://syed-apps.github.io/">
 <link rel="canonical" href="https://syed-apps.github.io/">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314263f'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial' font-size='28' font-weight='bold' fill='white'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b6e69'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial' font-size='28' font-weight='bold' fill='white'%3ES%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#fff;--text:#263241;--muted:#566377;--head:#14263f;--link:#1f5a96;--line:#dfe4ec;--band:#14263f;--band-text:#fff;--band-muted:#c3d0e2;--rule:#7fa8d6}
-@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#111a29;--text:#dce3ee;--muted:#a3b0c4;--head:#f1f5fb;--link:#8dbbee;--line:#2a374b;--band:#0b1423}}
+:root{color-scheme:light;--bg:#fff;--soft:#f2f6f7;--text:#1b2a33;--muted:#546873;--line:#dce5e8;--accent:#0b6e69;--on-accent:#fff}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0e171c;--soft:#152329;--text:#e2ecef;--muted:#9db2bb;--line:#273a43;--accent:#5fd0c4;--on-accent:#06211f}}
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font:16px/1.65 "Source Sans 3",system-ui,sans-serif;background:var(--bg);color:var(--text)}
-a{color:var(--link);text-underline-offset:3px}
-a:focus-visible{outline:3px solid var(--rule);outline-offset:3px}
-.wrap{width:min(880px,100% - 40px);margin:0 auto}
-header{background:var(--band);color:var(--band-muted);padding:22px 0 40px}
-header a{color:var(--band-text)}
-nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px 24px;font-size:15px;margin-bottom:34px}
-nav a{text-decoration:none}
-nav a:hover{text-decoration:underline}
-h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.2}
-h1{color:var(--band-text);font-size:clamp(30px,4.5vw,40px);letter-spacing:.2px}
-.role{color:var(--band-text);font-size:clamp(17px,2.5vw,19px);margin-top:8px;padding-top:10px;border-top:2px solid var(--rule);display:inline-block}
-.tagline{margin-top:14px;max-width:620px}
-.contact{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:22px}
-section{display:grid;grid-template-columns:190px 1fr;gap:12px 36px;padding:44px 0;border-bottom:1px solid var(--line)}
-h2{color:var(--head);font-size:19px}
-h3{color:var(--head);font-size:17px;font-weight:600}
-.meta{color:var(--muted);font-size:15px;margin-bottom:8px}
-.item+.item{margin-top:28px}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font:16px/1.65 "IBM Plex Sans",system-ui,sans-serif;background:var(--bg);color:var(--text)}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(960px,100% - 40px);margin:0 auto}
+.top{position:sticky;top:0;z-index:1;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 20px;padding:14px 0}
+.top a{text-decoration:none;color:var(--muted);font-size:15px}
+.top a:hover{color:var(--accent)}
+.top .name{color:var(--text);font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding:72px 0}
+h1{font-size:clamp(36px,6vw,56px);line-height:1.08;letter-spacing:-.02em;font-weight:600}
+.role{font-size:20px;color:var(--accent);font-weight:500;margin:12px 0}
+.hero p{color:var(--muted);max-width:520px}
+.hero .role{color:var(--accent)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{padding:10px 18px;border:1px solid var(--line);border-radius:8px;text-decoration:none;font-weight:500;color:var(--text)}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+figure{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:20px;min-width:0}
+pre{font:13px/2 "IBM Plex Mono",ui-monospace,monospace;overflow-x:auto}
+pre b{color:var(--accent);font-weight:400}
+figcaption{font-size:13px;color:var(--muted);margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
+section{display:grid;grid-template-columns:200px 1fr;gap:16px 40px;padding:56px 0;border-top:1px solid var(--line)}
+section>div{min-width:0}
+h2{font-size:21px;font-weight:600;line-height:1.3}
+h3{font-size:17px;font-weight:600}
+.meta{color:var(--muted);font-size:14px;margin-bottom:10px}
+.item+.item{margin-top:36px}
 ul{padding-left:18px}
-li{margin-bottom:5px}
-dt{color:var(--head);font-weight:600}
-dd{color:var(--muted);margin-bottom:12px}
-footer{padding:28px 0;color:var(--muted);font-size:14px}
-body{background:var(--page)}
-:root{--page:#f3f5f9;--card:#fff}
-@media (prefers-color-scheme:dark){:root{--page:#0f1726;--card:#162135}}
-main{padding-top:28px}
-section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:32px 36px;margin-bottom:18px;box-shadow:0 6px 18px -14px rgba(20,38,63,.35)}
-h2{align-self:start}
-h2::after{content:"";display:block;width:36px;height:3px;background:var(--link);margin-top:8px}
-#experience .item{position:relative;padding-left:24px;border-left:2px solid var(--line)}
-#experience .item::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--card);border:3px solid var(--link)}
-#experience .item+.item{margin-top:0;padding-top:28px}
-#experience .item+.item::before{top:35px}
-li::marker{color:var(--link)}
-dl{display:grid;grid-template-columns:minmax(120px,170px) 1fr}
-dt,dd{padding:10px 0;margin:0;border-bottom:1px solid var(--line)}
-dt{padding-right:14px}
-dt:last-of-type,dd:last-of-type{border-bottom:0}
-#projects .item:has(h3){border-left:3px solid var(--link);padding-left:18px}
-header{border-bottom:4px solid var(--rule)}
-header nav{padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,.14)}
-.contact{gap:10px;margin-top:24px}
-.contact a{padding:7px 16px;border:1px solid rgba(255,255,255,.35);border-radius:6px;text-decoration:none;font-size:15px;font-weight:600}
-.contact a:hover{border-color:#fff}
-header .contact a.primary{background:#fff;border-color:#fff;color:#14263f;order:-1}
-dd{display:flex;flex-wrap:wrap;gap:6px}
-dd span{border:1px solid var(--line);border-radius:5px;padding:1px 10px;font-size:14px;color:var(--text);background:var(--page)}
-@media (max-width:640px){section{padding:24px 20px}dl{display:block}dt{border:0;padding-bottom:0}section{grid-template-columns:1fr;padding:34px 0}nav{justify-content:flex-start;margin-bottom:36px}}
-@media print{header{border:0}.contact a,header .contact a.primary{border:0;padding:0;color:#000}body{background:none}section{border:0;box-shadow:none;padding:16px 0}nav{display:none}header{background:none;color:#000;padding:0}header a,h1,.role{color:#000}}
+li{margin-bottom:6px}
+li::marker{color:var(--accent)}
+dl>div{display:grid;grid-template-columns:170px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+dl>div:first-child{padding-top:0}
+dt{font-weight:500}
+dd{display:flex;flex-wrap:wrap;gap:8px}
+dd span{background:var(--soft);border-radius:6px;padding:2px 10px;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card .meta{margin:auto 0 0}
+.more{margin-top:18px}
+footer{padding:32px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:720px){.hero{grid-template-columns:1fr;padding:44px 0;gap:32px}section{grid-template-columns:1fr;padding:40px 0}dl>div{grid-template-columns:1fr;gap:6px}.top{position:static}}
+@media print{.top,figure,.actions .primary{display:none}section{padding:16px 0}.hero{display:block;padding:0 0 16px}}
+
+.wrap{width:min(820px,100% - 40px)}
+.top{position:static}
+.hero{display:block;padding:56px 0 48px}
+h1{font-size:clamp(32px,5vw,44px)}
+section{grid-template-columns:170px 1fr;padding:40px 0}
+dd{display:block}
+dl>div{border:0;padding:0 0 14px}
+.cards{display:block}
+.card{border:0;border-radius:0;padding:0;margin-bottom:24px}
+.card .meta{margin:0}
+@media (max-width:720px){section{grid-template-columns:1fr;padding:32px 0}}
+body{font-size:14.5px;line-height:1.6}
+h1{font-size:clamp(26px,4vw,32px)}
+h2{font-size:17px}
+h3{font-size:15px}
+.role{font-size:16px}
+.top a,.btn{font-size:14px}
+.meta,footer{font-size:13px}
 </style>
 </head>
 <body>
 
-<header>
+<header class="top">
   <div class="wrap">
+    <a class="name" href="#">Syed Ikram Ali</a>
     <nav aria-label="Main navigation">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
@@ -84,23 +98,27 @@ dd span{border:1px solid var(--line);border-radius:5px;padding:1px 10px;font-siz
       <a href="#projects">Projects</a>
       <a href="#education">Education</a>
     </nav>
-    <h1>Syed Ikram Ali</h1>
-    <p class="role">Senior Software Developer</p>
-    <p class="tagline">Building reliable enterprise software with .NET, Azure and healthcare integration for more than 10 years. Based in Mississauga, Ontario.</p>
-    <div class="contact">
-      <a href="mailto:syed.ikramali@gmail.com">syed.ikramali@gmail.com</a>
-      <a href="https://github.com/syed-apps" target="_blank" rel="noopener">GitHub</a>
-      <a class="primary" href="documents/Syed-Ikram-Ali-Resume.pdf" target="_blank" rel="noopener">Download résumé</a>
-    </div>
   </div>
 </header>
 
 <main class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Syed Ikram Ali</h1>
+      <p class="role">Senior Software Developer</p>
+      <p>Building reliable enterprise software with .NET, Azure and healthcare integration for more than 10 years. Based in Mississauga, Ontario.</p>
+      <div class="actions">
+        <a class="btn primary" href="documents/Syed-Ikram-Ali-Resume.pdf" target="_blank" rel="noopener">Download résumé</a>
+        <a class="btn" href="mailto:syed.ikramali@gmail.com">Email me</a>
+        <a class="btn" href="https://github.com/syed-apps" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
 
   <section id="about">
     <h2>About</h2>
     <div>
-      <p>I am a senior software developer who designs, builds and supports enterprise applications on the Microsoft stack. My work spans backend architecture, REST APIs, system integration, deployment and production support, with a strong focus on healthcare interoperability using HL7, DICOM and RIS/PACS. I am currently expanding into Azure AI, including retrieval-augmented generation (RAG), AI agents and the Model Context Protocol (MCP).</p>
+      <p>I design, build and support enterprise applications on the Microsoft stack. My work spans backend architecture, REST APIs, system integration, deployment and production support, with a strong focus on healthcare interoperability using HL7, DICOM and RIS/PACS. I am currently expanding into Azure AI, including retrieval-augmented generation (RAG), AI agents and the Model Context Protocol (MCP).</p>
     </div>
   </section>
 
@@ -142,29 +160,31 @@ dd span{border:1px solid var(--line);border-radius:5px;padding:1px 10px;font-siz
   <section id="skills">
     <h2>Skills</h2>
     <dl>
-      <dt>Backend</dt><dd><span>C#</span> <span>.NET</span> <span>.NET Framework</span> <span>.NET Core</span> <span>ASP.NET Core</span> <span>Web API</span> <span>WCF</span> <span>MVC</span> <span>Entity Framework</span> <span>LINQ</span> <span>Dapper</span> </dd>
-      <dt>Frontend</dt><dd><span>Angular</span> <span>JavaScript</span> <span>TypeScript</span> <span>HTML5</span> <span>CSS3</span> <span>.NET MAUI</span> </dd>
-      <dt>Databases</dt><dd><span>SQL Server</span> <span>T-SQL</span> <span>SQLite</span> <span>database design</span> <span>query optimization</span> </dd>
-      <dt>Cloud and DevOps</dt><dd><span>Azure</span> <span>Docker</span> <span>Linux</span> <span>Git</span> <span>GitHub</span> <span>GitLab</span> <span>Jenkins</span> <span>Bamboo</span> <span>CI/CD</span> </dd>
-      <dt>Healthcare integration</dt><dd><span>HL7</span> <span>FHIR</span> <span>DICOM</span> <span>RIS/PACS</span> <span>Mirth Connect</span> </dd>
-      <dt>AI</dt><dd><span>Azure AI Foundry</span> <span>Azure AI Search</span> <span>Generative AI</span> <span>RAG</span> <span>AI agents</span> <span>MCP</span> </dd>
+      <div><dt>Backend</dt><dd>C#, .NET, .NET Framework, .NET Core, ASP.NET Core, Web API, WCF, MVC, Entity Framework, LINQ, Dapper</dd></div>
+      <div><dt>Frontend</dt><dd>Angular, JavaScript, TypeScript, HTML5, CSS3, .NET MAUI</dd></div>
+      <div><dt>Databases</dt><dd>SQL Server, T-SQL, SQLite, Database design, Query optimization</dd></div>
+      <div><dt>Cloud and DevOps</dt><dd>Azure, Docker, Linux, Git, GitHub, GitLab, Jenkins, Bamboo, CI/CD</dd></div>
+      <div><dt>Healthcare integration</dt><dd>HL7, FHIR, DICOM, RIS/PACS, Mirth Connect</dd></div>
+      <div><dt>AI</dt><dd>Azure AI Foundry, Azure AI Search, Generative AI, RAG, AI agents, MCP</dd></div>
     </dl>
   </section>
 
   <section id="projects">
     <h2>Projects</h2>
     <div>
-      <div class="item">
-        <h3>DoctorQ</h3>
-        <p>An end-to-end healthcare application combining a mobile app, secure backend APIs, a SQL Server database and SMS messaging.</p>
-        <p class="meta">.NET MAUI, ASP.NET Core, C# 12, SQL Server, EF Core, JWT, Twilio</p>
+      <div class="cards">
+        <article class="card">
+          <h3>DoctorQ</h3>
+          <p>An end-to-end healthcare application combining a mobile app, secure backend APIs, a SQL Server database and SMS messaging.</p>
+          <p class="meta">.NET MAUI, ASP.NET Core, C# 12, SQL Server, EF Core, JWT, Twilio</p>
+        </article>
+        <article class="card">
+          <h3>Azure AI applications</h3>
+          <p>Retrieval-augmented and agent-based applications, including tool integration through MCP.</p>
+          <p class="meta">Azure AI Foundry, Azure AI Search, Python, RAG, MCP</p>
+        </article>
       </div>
-      <div class="item">
-        <h3>Azure AI applications</h3>
-        <p>Retrieval-augmented and agent-based applications, including tool integration through MCP.</p>
-        <p class="meta">Azure AI Foundry, Azure AI Search, Python, RAG, MCP</p>
-      </div>
-      <p class="item"><a href="https://github.com/syed-apps" target="_blank" rel="noopener">View my work on GitHub</a></p>
+      <p class="more"><a href="https://github.com/syed-apps" target="_blank" rel="noopener">View my work on GitHub</a></p>
     </div>
   </section>
 
@@ -186,7 +206,6 @@ dd span{border:1px solid var(--line);border-radius:5px;padding:1px 10px;font-siz
       <li>BSc Mathematics, University of Peshawar</li>
     </ul>
   </section>
-
 </main>
 
 <footer class="wrap">© 2026 Syed Ikram Ali</footer>
