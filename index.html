@@ -1,132 +1,1751 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta property="og:title" content="Syed Ikram Ali, Senior Software Developer">
-<meta property="og:type" content="website">
-<title>Syed Ikram Ali | Senior Software Developer</title>
-<meta name="description" content="Senior Software Developer with 10+ years in .NET, C#, Azure and healthcare integration.">
-<style>
-:root{color-scheme:light dark;--bg:#f6f8fa;--card:#fff;--text:#1f2933;--muted:#566473;--head:#14213d;--link:#0969a8;--line:#dde3ea}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1623;--card:#182133;--text:#e6ebf2;--muted:#a5b1c2;--head:#0a1020;--link:#6cc0f5;--line:#2c3950}}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:110px}
-body{font-family:"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
-a{color:var(--link)}
-header{position:sticky;top:0;background:var(--head);color:#fff;padding:10px 20px}
-.bar{max-width:920px;margin:auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 20px}
-h1{font-size:1.25rem;line-height:1.3}
-header p{font-size:.85rem;color:#c5d6ee}
-nav{display:flex;flex-wrap:wrap;gap:4px 16px}
-nav a{color:#fff;text-decoration:none;font-size:.9rem}
-nav a:hover{text-decoration:underline}
-main{max-width:960px;margin:auto;padding:8px 20px}
-section{padding:24px 0;border-bottom:1px solid var(--line)}
-h2{font-size:1.3rem;margin-bottom:12px}
-h3{font-size:1.05rem}
-.muted{color:var(--muted)}
-ul.list{padding-left:20px;margin-top:8px}
-dl{display:grid;grid-template-columns:170px 1fr;gap:8px 16px}
-dt{font-weight:600}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
-.card,#certs a{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px}
-#certs{list-style:none;margin-top:12px}
-#certs a{display:block;height:100%;text-decoration:none;font-weight:600}
-#certs a:hover{border-color:var(--link)}
-footer{text-align:center;padding:20px;font-size:.85rem;color:var(--muted)}
-@media (max-width:600px){header{position:static}html{scroll-padding-top:0}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:10px}}
-.job{margin-bottom:20px}.more{margin-top:12px}
-a:focus-visible{outline:3px solid #f0a020;outline-offset:2px}
-.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;z-index:9;background:#fff;padding:8px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{header{position:static}nav,.skip{display:none}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Syed Ikram Ali | Senior Software Developer</title>
+
+  <meta name="description" content="Syed Ikram Ali is a Senior Software Developer with 10+ years of experience in C#, .NET, Azure, enterprise applications, healthcare integration and emerging AI technologies.">
+
+  <meta name="author" content="Syed Ikram Ali">
+  <meta name="theme-color" content="#101d32">
+
+  <meta property="og:title" content="Syed Ikram Ali | Senior Software Developer">
+  <meta property="og:description" content="Senior Software Developer specializing in .NET, Azure, enterprise applications and healthcare technology.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://syed-apps.github.io/">
+
+  <link rel="canonical" href="https://syed-apps.github.io/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23101d32'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='27' font-weight='bold' fill='white'%3ES%3C/text%3E%3C/svg%3E">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* =========================================
+       1. DESIGN SYSTEM
+    ========================================= */
+
+    :root {
+      --navy: #101d32;
+      --navy-light: #192b45;
+      --blue: #2864a8;
+      --blue-hover: #1d508d;
+
+      --background: #ffffff;
+      --surface: #f7f9fc;
+      --surface-blue: #f1f5fa;
+
+      --text: #202c3b;
+      --muted: #647184;
+      --light-text: #8995a5;
+
+      --border: #e5eaf0;
+
+      --container: 1120px;
+
+      --radius: 8px;
+      --transition: 180ms ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 15px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    .container {
+      width: min(var(--container), calc(100% - 48px));
+      margin: 0 auto;
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    .accent {
+      color: var(--blue);
+    }
+
+    /* =========================================
+       2. ACCESSIBILITY
+    ========================================= */
+
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 16px;
+      background: white;
+      color: var(--navy);
+      padding: 10px 16px;
+      z-index: 2000;
+    }
+
+    .skip-link:focus {
+      top: 10px;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid #78a9e0;
+      outline-offset: 4px;
+    }
+
+    /* =========================================
+       3. HEADER AND NAVIGATION
+    ========================================= */
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.97);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(12px);
+    }
+
+    .nav-wrapper {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.35;
+    }
+
+    .brand-name {
+      color: var(--navy);
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.6px;
+    }
+
+    .brand-title {
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 500;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .nav-links a {
+      font-size: 12px;
+      color: #526073;
+      font-weight: 600;
+      transition: color var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--blue);
+    }
+
+    .nav-links .contact-link {
+      padding: 9px 16px;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      color: var(--navy);
+    }
+
+    .nav-links .contact-link:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 0;
+      color: var(--navy);
+      font-size: 25px;
+      cursor: pointer;
+      padding: 5px;
+    }
+
+    /* =========================================
+       4. HERO SECTION
+    ========================================= */
+
+    .hero {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-content {
+      padding-top: 105px;
+      padding-bottom: 105px;
+      max-width: 850px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 5.5vw, 58px);
+      line-height: 1.15;
+      letter-spacing: -2.2px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 18px;
+    }
+
+    .hero h2 {
+      font-size: clamp(17px, 2.5vw, 23px);
+      font-weight: 600;
+      color: #52657c;
+      line-height: 1.5;
+      margin-bottom: 25px;
+    }
+
+    .hero-description {
+      max-width: 730px;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.9;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 32px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 11px 22px;
+      border-radius: 5px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: all var(--transition);
+    }
+
+    .button-primary {
+      background: var(--navy);
+      color: white;
+      border: 1px solid var(--navy);
+    }
+
+    .button-primary:hover {
+      background: var(--blue);
+      border-color: var(--blue);
+    }
+
+    .button-secondary {
+      background: white;
+      border: 1px solid #ccd5e0;
+      color: var(--navy);
+    }
+
+    .button-secondary:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      margin-top: 38px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .hero-meta span::before {
+      content: "";
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--blue);
+      margin-right: 9px;
+      vertical-align: middle;
+    }
+
+    /* =========================================
+       5. GENERAL SECTION STYLES
+    ========================================= */
+
+    .section {
+      padding: 88px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-heading {
+      margin-bottom: 42px;
+    }
+
+    .section-label {
+      display: block;
+      color: var(--blue);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .section-heading h2 {
+      color: var(--navy);
+      font-size: 30px;
+      letter-spacing: -0.8px;
+      line-height: 1.35;
+      font-weight: 700;
+    }
+
+    .section-intro {
+      max-width: 720px;
+      color: var(--muted);
+      margin-top: 13px;
+    }
+
+    /* =========================================
+       6. PROFESSIONAL SUMMARY
+    ========================================= */
+
+    .summary-content {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 65px;
+      align-items: start;
+    }
+
+    .summary-text p {
+      color: var(--muted);
+      margin-bottom: 17px;
+      line-height: 1.95;
+    }
+
+    .summary-focus {
+      border-left: 3px solid var(--blue);
+      padding: 7px 0 7px 24px;
+    }
+
+    .summary-focus h3 {
+      font-size: 15px;
+      color: var(--navy);
+      margin-bottom: 16px;
+    }
+
+    .focus-list li {
+      padding: 8px 0;
+      color: var(--muted);
+      font-size: 13px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* =========================================
+       7. TECHNICAL SKILLS
+    ========================================= */
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .skill-card {
+      padding: 25px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .skill-card h3 {
+      color: var(--navy);
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 13px;
+    }
+
+    .skill-card p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    /* =========================================
+       8. PROFESSIONAL EXPERIENCE
+    ========================================= */
+
+    .experience-list {
+      max-width: 900px;
+    }
+
+    .experience-item {
+      display: grid;
+      grid-template-columns: 205px 1fr;
+      gap: 35px;
+      padding: 30px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .experience-item:first-child {
+      border-top: none;
+      padding-top: 0;
+    }
+
+    .experience-date {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+      padding-top: 5px;
+    }
+
+    .experience-details h3 {
+      color: var(--navy);
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .experience-company {
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 600;
+      margin: 5px 0 14px;
+    }
+
+    .experience-details p,
+    .experience-details li {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    .experience-details ul {
+      list-style: disc;
+      padding-left: 20px;
+      margin-top: 10px;
+    }
+
+    .experience-details li {
+      padding: 3px 0;
+    }
+
+    /* =========================================
+       9. FEATURED PROJECTS
+    ========================================= */
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .project-card {
+      padding: 30px;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      display: flex;
+      flex-direction: column;
+      min-height: 260px;
+      transition: border-color var(--transition);
+    }
+
+    .project-card:hover {
+      border-color: #a9bfd9;
+    }
+
+    .project-number {
+      font-size: 11px;
+      color: var(--blue);
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 15px;
+    }
+
+    .project-card h3 {
+      font-size: 19px;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .project-card p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    .project-tech {
+      color: #52657c;
+      font-size: 11px;
+      line-height: 1.9;
+      margin-top: 17px;
+      font-weight: 600;
+    }
+
+    .project-links {
+      display: flex;
+      gap: 20px;
+      margin-top: auto;
+      padding-top: 20px;
+    }
+
+    .project-links a {
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .project-links a:hover {
+      text-decoration: underline;
+    }
+
+    .github-cta {
+      margin-top: 30px;
+    }
+
+    /* =========================================
+       10. CERTIFICATIONS AND DEVELOPMENT
+    ========================================= */
+
+    .cert-group {
+      margin-bottom: 38px;
+    }
+
+    .cert-group h3 {
+      color: var(--navy);
+      font-size: 16px;
+      margin-bottom: 18px;
+    }
+
+    .cert-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 13px;
+    }
+
+    .cert-item {
+      padding: 19px 22px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .cert-item strong {
+      display: block;
+      color: var(--navy);
+      font-size: 13px;
+      margin-bottom: 4px;
+    }
+
+    .cert-item small {
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .cert-item a {
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .cert-item a:hover {
+      text-decoration: underline;
+    }
+
+    .development-note {
+      padding: 22px 25px;
+      background: var(--surface);
+      border-left: 3px solid var(--blue);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* =========================================
+       11. EDUCATION
+    ========================================= */
+
+    .education-list {
+      max-width: 850px;
+    }
+
+    .education-item {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .education-item h3 {
+      color: var(--navy);
+      font-size: 15px;
+      margin-bottom: 5px;
+    }
+
+    .education-item p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* =========================================
+       12. CONTACT
+    ========================================= */
+
+    .contact-section {
+      background: var(--navy);
+      color: white;
+      border: none;
+    }
+
+    .contact-section .section-label {
+      color: #91b8e8;
+    }
+
+    .contact-section .section-heading h2 {
+      color: white;
+    }
+
+    .contact-section .section-intro {
+      color: #c1cbd9;
+    }
+
+    .contact-content {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 35px;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .contact-details a {
+      color: white;
+      font-size: 13px;
+      border-bottom: 1px solid #657c9a;
+      padding-bottom: 4px;
+    }
+
+    .contact-details a:hover {
+      color: #a9cafa;
+    }
+
+    .contact-actions .button {
+      background: white;
+      color: var(--navy);
+      border-color: white;
+    }
+
+    .contact-actions .button:hover {
+      background: #eaf1f9;
+    }
+
+    /* =========================================
+       13. FOOTER
+    ========================================= */
+
+    .site-footer {
+      background: #0b1729;
+      color: #aebacc;
+      padding: 25px 0;
+      font-size: 11px;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    /* =========================================
+       14. RESPONSIVE DESIGN
+    ========================================= */
+
+    @media (max-width: 900px) {
+      .nav-links {
+        gap: 14px;
+      }
+
+      .nav-links a {
+        font-size: 11px;
+      }
+
+      .summary-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-wrapper {
+        min-height: 68px;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        padding: 18px 24px 24px;
+        background: white;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        display: block;
+        padding: 11px 0;
+        font-size: 13px;
+      }
+
+      .nav-links .contact-link {
+        border: none;
+        padding: 11px 0;
+      }
+
+      .hero-content {
+        padding-top: 75px;
+        padding-bottom: 75px;
+      }
+
+      .section {
+        padding: 65px 0;
+      }
+
+      .experience-item {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cert-list {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        width: calc(100% - 36px);
+      }
+
+      .hero h1 {
+        letter-spacing: -1.5px;
+      }
+
+      .hero-meta {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section-heading h2 {
+        font-size: 26px;
+      }
+
+      .contact-content {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .contact-details {
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .cert-item {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    /* =========================================
+       15. PRINT STYLES
+    ========================================= */
+
+    @media print {
+      .site-header,
+      .hero-actions,
+      .contact-actions,
+      .site-footer,
+      .menu-toggle {
+        display: none !important;
+      }
+
+      body {
+        color: #222;
+        background: white;
+      }
+
+      .section {
+        padding: 25px 0;
+        break-inside: avoid;
+      }
+
+      .hero-content {
+        padding: 35px 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+  </style>
 </head>
+
 <body>
 
-<a class="skip" href="#main">Skip to content</a>
-<header>
-  <div class="bar">
-    <div>
-      <h1>Syed Ikram Ali</h1>
-      <p>Senior Software Developer, .NET and healthcare integration</p>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- =========================================
+       A. PROFESSIONAL HEADER
+  ========================================== -->
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+
+      <a href="#home" class="brand" aria-label="Syed Ikram Ali home">
+        <span class="brand-name">Syed Ikram Ali</span>
+        <span class="brand-title">SENIOR SOFTWARE DEVELOPER</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mainNavigation">
+        ☰
+      </button>
+
+      <nav class="nav-links" id="mainNavigation" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="contact-link">Contact</a>
+      </nav>
+
     </div>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#certifications">Certifications</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
-</header>
+  </header>
 
-<main id="main">
-<section id="about"><h2>About</h2>
-<p>Senior Software Developer with 10+ years of experience designing and delivering enterprise software across the full development lifecycle. I specialize in C#, .NET, SQL Server, Azure, API development and healthcare integration (HL7, DICOM, RIS/PACS), with a growing focus on Generative AI and application modernization. Based in Mississauga, Ontario.</p></section>
 
-<section id="skills"><h2>Technical skills</h2><dl>
-<dt>Languages</dt><dd>C#, Python, JavaScript, SQL</dd>
-<dt>Application development</dt><dd>ASP.NET Core, Web API, MVC, Web Forms, .NET MAUI, Angular, Entity Framework, Dapper</dd>
-<dt>Data</dt><dd>SQL Server, SQLite, database design</dd>
-<dt>Cloud and DevOps</dt><dd>Azure, Azure CLI, Docker, Linux (Ubuntu), Jenkins, GitLab, GitHub, Bash, PowerShell, CI/CD</dd>
-<dt>Healthcare</dt><dd>HL7, DICOM, RIS/PACS</dd>
-<dt>Generative AI</dt><dd>Azure AI Foundry, LLMs, agents, RAG, MCP</dd></dl></section>
+  <main id="main">
 
-<section id="experience"><h2>Experience</h2>
-<article class="job"><h3>Senior Software Developer, University Health Network (UHN)</h3><p class="muted">March 2019 to present, Toronto</p><ul class="list"><li>Build features for an enterprise healthcare application covering patient and document management, procedure requisitions, scheduling, waitlists, preliminary diagnosis and clinical reporting.</li><li>Develop HL7 integration workflows (ADT, ORM, ORU, including preliminary diagnosis results) and support Epic integration.</li><li>Implemented Active Directory sign-in and integrated Dragon Medical speech recognition and DYMO label printing.</li><li>Improve build and release automation with GitLab and Jenkins, and maintain automatic workstation updates.</li><li>Raise quality through code reviews, automated testing (NUnit, Moq) and proofs of concept for new technologies.</li></ul></article>
-<article class="job"><h3>Application Developer, Harris Computers</h3><p class="muted">September 2015 to March 2019, Toronto</p><ul class="list"><li>Developed business applications and REST APIs with C#, ASP.NET, Angular and SQL Server.</li><li>Designed an SMS intake and triage solution with Twilio that lets help seekers reach iCarol by text message.</li><li>Built contact management, crisis intervention, referral and case management features.</li><li>Managed UAT and production deployments with Octopus Deploy and resolved production issues.</li></ul></article>
-<article class="job"><h3>SharePoint Developer, ESOLPK</h3><p class="muted">2011 to 2013, Islamabad</p><ul class="list"><li>Built SharePoint portals, workflows, custom forms and ASP.NET web parts.</li><li>Automated administration with PowerShell and supported SQL Server databases.</li></ul></article>
-</section>
+    <!-- =========================================
+         B. HERO SECTION
+    ========================================== -->
 
-<section id="projects"><h2>Projects</h2><div class="grid">
-<div class="card"><h3>DoctorQ</h3><p>Designed and built end to end with .NET MAUI, ASP.NET Core Web API, SQL Server and Twilio SMS, and hosted on DigitalOcean Ubuntu servers.</p></div>
-<div class="card"><h3>Azure AI agents and RAG</h3><p>Agents with MCP tools and function calling, retrieval with Azure AI Search, and vision, text analysis and information extraction.</p></div>
-</div><p class="more"><a href="https://github.com/syed-apps">View projects on GitHub</a></p></section>
+    <section class="hero" id="home">
+      <div class="container">
 
-<section id="certifications"><h2>Certifications and training</h2>
-<h3>Microsoft certifications</h3><ul class="list"><li>Microsoft Certified Solutions Developer (MCSD)</li><li>Microsoft SharePoint Developer (MCSE)</li></ul>
-<h3 class="more">AI training completed</h3><ul class="list"><li>Microsoft Azure AI Apps and Agents Developer Associate (AI-103)</li><li>AWS Certified AI Practitioner</li></ul>
-<ul id="certs" class="grid" aria-live="polite"></ul>
-<p id="cert-status" class="muted">Loading certificates…</p></section>
+        <div class="hero-content">
 
-<section id="education"><h2>Education</h2><ul class="list"><li>Master of Computer Engineering, Mid Sweden University, Sundsvall</li><li>Master of Computer Science, International Islamic University Islamabad</li><li>B.Sc. Mathematics, University of Peshawar</li></ul></section>
+          <span class="eyebrow">Software Engineering & Technology</span>
 
-<section id="contact"><h2>Contact</h2>
-<p><a href="mailto:syed.ikramali@gmail.com">syed.ikramali@gmail.com</a></p>
-<p><a href="https://github.com/syed-apps">github.com/syed-apps</a></p></section>
-</main>
+          <h1>
+            Building reliable software
+            for complex business needs.
+          </h1>
 
-<footer>© 2026 Syed Ikram Ali</footer>
+          <h2>
+            Senior Software Developer |
+            .NET | Azure | Generative AI
+          </h2>
 
-<script>
-// PDFs placed in the repo's "certificates" folder are listed automatically.
-const REPO = "syed-apps/syed-apps.github.io";
-const list = document.getElementById("certs");
-const status = document.getElementById("cert-status");
+          <p class="hero-description">
+            I am a software developer with 10+ years of experience
+            designing, developing and maintaining enterprise applications.
+            My background includes C#, .NET, backend architecture,
+            Microsoft Azure and healthcare technology integrations.
+            I am also expanding my expertise in Generative AI,
+            intelligent applications and AI-powered solutions.
+          </p>
 
-fetch(`https://api.github.com/repos/${REPO}/contents/certificates`)
-  .then(r => { if (r.status === 404) return []; if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(files => {
-    const pdfs = files.filter(f => f.name.toLowerCase().endsWith(".pdf"));
-    for (const f of pdfs) {
-      const li = document.createElement("li");
-      const a = document.createElement("a");
-      a.href = "certificates/" + encodeURIComponent(f.name);
-      a.target = "_blank";
-      a.rel = "noopener";
-      a.textContent = f.name.replace(/\.pdf$/i, "").replace(/[-_]+/g, " ");
-      li.appendChild(a);
-      list.appendChild(li);
-    }
-    status.textContent = pdfs.length ? "Select a certificate to open the PDF." : "Certificates will be added soon.";
-  })
-  .catch(() => {
-    status.innerHTML = `The list couldn’t load. <a href="https://github.com/${REPO}/tree/HEAD/certificates">View certificates on GitHub</a>.`;
-  });
-</script>
+          <div class="hero-actions">
+            <a href="#projects" class="button button-primary">
+              View Projects &rarr;
+            </a>
+
+            <a href="documents/Syed-Ikram-Ali-Resume.pdf"
+               class="button button-secondary"
+               target="_blank"
+               rel="noopener">
+              Download Resume &darr;
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span>10+ Years Software Development</span>
+            <span>Mississauga, Ontario, Canada</span>
+            <span>Enterprise & Healthcare Technology</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================================
+         C. PROFESSIONAL SUMMARY
+    ========================================== -->
+
+    <section class="section" id="about">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-label">01 / About</span>
+          <h2>Professional Summary</h2>
+          <p class="section-intro">
+            Enterprise software engineering experience combined
+            with a focus on modern cloud and AI technologies.
+          </p>
+        </div>
+
+        <div class="summary-content">
+
+          <div class="summary-text">
+
+            <p>
+              I specialize in developing and supporting enterprise
+              software solutions using the Microsoft technology stack.
+              My experience spans the full software development
+              lifecycle, from application design and backend development
+              to integration, deployment and ongoing maintenance.
+            </p>
+
+            <p>
+              My professional background includes healthcare IT,
+              enterprise application development, REST APIs,
+              database technologies and system interoperability.
+              I have worked with healthcare standards and technologies
+              including HL7, DICOM and RIS/PACS.
+            </p>
+
+            <p>
+              Alongside my established .NET engineering experience,
+              I am actively developing expertise in Microsoft Azure AI,
+              Generative AI, Retrieval-Augmented Generation (RAG),
+              AI agents and Model Context Protocol (MCP).
+            </p>
+
+          </div>
+
+          <div class="summary-focus">
+
+            <h3>Areas of Professional Focus</h3>
+
+            <ul class="focus-list">
+              <li>Enterprise Software Architecture</li>
+              <li>C# and .NET Development</li>
+              <li>Backend and REST API Engineering</li>
+              <li>Microsoft Azure Technologies</li>
+              <li>Healthcare IT & Interoperability</li>
+              <li>Application Modernization</li>
+              <li>Generative AI & Intelligent Applications</li>
+            </ul>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================================
+         D. TECHNICAL SKILLS
+    ========================================== -->
+
+    <section class="section" id="skills">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-label">02 / Expertise</span>
+          <h2>Technical Skills</h2>
+          <p class="section-intro">
+            Technologies, frameworks and platforms used across
+            enterprise software development and ongoing professional learning.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+
+          <article class="skill-card">
+            <h3>Backend Development</h3>
+            <p>
+              C#, .NET, .NET Framework, .NET Core,
+              ASP.NET Core, Web API, WCF, MVC,
+              Entity Framework, LINQ, Dapper.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <h3>Frontend Development</h3>
+            <p>
+              Angular, JavaScript, TypeScript,
+              HTML5, CSS3, .NET MAUI.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <h3>Database Technologies</h3>
+            <p>
+              Microsoft SQL Server, T-SQL,
+              SQLite, relational database design,
+              query optimization.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <h3>Cloud & DevOps</h3>
+            <p>
+              Microsoft Azure, Docker, Linux,
+              Git, GitHub, GitLab, Jenkins,
+              Bamboo, CI/CD.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <h3>Healthcare Integration</h3>
+            <p>
+              HL7, FHIR, DICOM, RIS/PACS,
+              Mirth Connect, healthcare
+              application interoperability.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <h3>AI & Emerging Technologies</h3>
+            <p>
+              Azure AI Foundry, Azure AI Search,
+              Generative AI, RAG, AI Agents,
+              MCP, LLM application development.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================================
+         E. PROFESSIONAL EXPERIENCE
+    ========================================== -->
+
+    <section class="section" id="experience">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-label">03 / Career</span>
+          <h2>Professional Experience</h2>
+          <p class="section-intro">
+            Professional experience in enterprise software,
+            application development and technology integration.
+          </p>
+        </div>
+
+        <div class="experience-list">
+
+          <!-- UHN -->
+
+          <article class="experience-item">
+
+            <div class="experience-date">
+              March 2019 – Present
+              <br>
+              Toronto, Canada
+            </div>
+
+            <div class="experience-details">
+
+              <h3>Senior Software Developer</h3>
+
+              <div class="experience-company">
+                University Health Network (UHN)
+              </div>
+
+              <p>
+                Working on enterprise healthcare software
+                and application integration within a complex
+                healthcare technology environment.
+              </p>
+
+              <ul>
+                <li>
+                  Develop and maintain enterprise healthcare
+                  applications supporting clinical workflows,
+                  patient management, scheduling and reporting.
+                </li>
+
+                <li>
+                  Build and maintain HL7 integration workflows,
+                  including ADT, ORM and ORU messaging.
+                </li>
+
+                <li>
+                  Work with healthcare technologies and
+                  integrations involving Epic, RIS/PACS
+                  and DICOM.
+                </li>
+
+                <li>
+                  Develop backend application functionality
+                  using C#, .NET, APIs and SQL Server.
+                </li>
+
+                <li>
+                  Integrate Active Directory authentication,
+                  Dragon Medical speech recognition
+                  and DYMO label printing.
+                </li>
+
+                <li>
+                  Support build and release automation,
+                  application updates, testing and
+                  production maintenance.
+                </li>
+              </ul>
+
+            </div>
+          </article>
+
+
+          <!-- HARRIS COMPUTERS -->
+
+          <article class="experience-item">
+
+            <div class="experience-date">
+              September 2015 – March 2019
+              <br>
+              Toronto, Canada
+            </div>
+
+            <div class="experience-details">
+
+              <h3>Application Developer</h3>
+
+              <div class="experience-company">
+                Harris Computers
+              </div>
+
+              <p>
+                Developed business applications and software
+                solutions using Microsoft technologies.
+              </p>
+
+              <ul>
+                <li>
+                  Developed business applications and REST APIs
+                  using C#, ASP.NET, Angular and SQL Server.
+                </li>
+
+                <li>
+                  Designed an SMS intake and triage solution
+                  using Twilio for the iCarol platform.
+                </li>
+
+                <li>
+                  Developed contact management, crisis
+                  intervention, referral and case management
+                  functionality.
+                </li>
+
+                <li>
+                  Supported UAT, production deployments,
+                  application maintenance and issue resolution.
+                </li>
+              </ul>
+
+            </div>
+          </article>
+
+
+          <!-- ESOLPK -->
+
+          <article class="experience-item">
+
+            <div class="experience-date">
+              2011 – 2013
+              <br>
+              Islamabad, Pakistan
+            </div>
+
+            <div class="experience-details">
+
+              <h3>SharePoint Developer</h3>
+
+              <div class="experience-company">
+                ESOLPK
+              </div>
+
+              <ul>
+                <li>
+                  Developed SharePoint portals,
+                  workflows, custom forms and
+                  ASP.NET web parts.
+                </li>
+
+                <li>
+                  Automated administrative tasks using
+                  PowerShell and supported SQL Server databases.
+                </li>
+              </ul>
+
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================================
+         F. FEATURED PROJECTS
+    ========================================== -->
+
+    <section class="section" id="projects">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-label">04 / Selected Work</span>
+          <h2>Featured Projects</h2>
+          <p class="section-intro">
+            Selected application development projects and
+            technical explorations.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- DoctorQ -->
+
+          <article class="project-card">
+
+            <div class="project-number">PROJECT 01</div>
+
+            <h3>DoctorQ</h3>
+
+            <p>
+              A healthcare application project built around
+              mobile application development, backend APIs,
+              database integration and SMS communication.
+            </p>
+
+            <div class="project-tech">
+              .NET MAUI · ASP.NET Core · C# 12 ·
+              SQL Server · EF Core · JWT · Twilio
+            </div>
+
+            <div class="project-links">
+              <!-- Replace with the actual repository URL -->
+              <a href="https://github.com/syed-apps"
+                 target="_blank"
+                 rel="noopener">
+                GitHub Profile &rarr;
+              </a>
+            </div>
+
+          </article>
+
+
+          <!-- Azure AI -->
+
+          <article class="project-card">
+
+            <div class="project-number">PROJECT 02</div>
+
+            <h3>Azure AI & Intelligent Applications</h3>
+
+            <p>
+              Hands-on development and exploration of
+              AI-powered applications, retrieval-based
+              solutions, agent workflows and tool integration.
+            </p>
+
+            <div class="project-tech">
+              Azure AI Foundry · Azure AI Search ·
+              Python · RAG · AI Agents · MCP
+            </div>
+
+            <div class="project-links">
+              <!-- Replace with the actual repository URL -->
+              <a href="https://github.com/syed-apps"
+                 target="_blank"
+                 rel="noopener">
+                GitHub Profile &rarr;
+              </a>
+            </div>
+
+          </article>
+
+
+          <!-- .NET -->
+
+          <article class="project-card">
+
+            <div class="project-number">PROJECT 03</div>
+
+            <h3>.NET Application Development</h3>
+
+            <p>
+              Software development experiments and
+              practical examples involving REST APIs,
+              backend architecture, data access and
+              modern .NET development.
+            </p>
+
+            <div class="project-tech">
+              C# · .NET · ASP.NET Core ·
+              Web API · SQL Server · EF Core
+            </div>
+
+            <div class="project-links">
+              <!-- Replace with the actual repository URL -->
+              <a href="https://github.com/syed-apps"
+                 target="_blank"
+                 rel="noopener">
+                GitHub Profile &rarr;
+              </a>
+            </div>
+
+          </article>
+
+
+          <!-- AI Development -->
+
+          <article class="project-card">
+
+            <div class="project-number">PROJECT 04</div>
+
+            <h3>AI Development & Learning</h3>
+
+            <p>
+              Practical learning exercises and experiments
+              exploring AI application development,
+              Azure services, agents, MCP and
+              enterprise AI integration patterns.
+            </p>
+
+            <div class="project-tech">
+              Python · Azure · Generative AI ·
+              LLMs · MCP · AI Application Development
+            </div>
+
+            <div class="project-links">
+              <!-- Replace with the actual repository URL -->
+              <a href="https://github.com/syed-apps"
+                 target="_blank"
+                 rel="noopener">
+                GitHub Profile &rarr;
+              </a>
+            </div>
+
+          </article>
+
+        </div>
+
+        <div class="github-cta">
+          <a href="https://github.com/syed-apps"
+             target="_blank"
+             rel="noopener"
+             class="button button-secondary">
+            Explore GitHub Repositories &rarr;
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =========================================
+         G. CERTIFICATIONS & PROFESSIONAL DEVELOPMENT
+    ========================================== -->
+
+    <section class="section" id="certifications">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-label">05 / Learning</span>
+          <h2>Certifications & Professional Development</h2>
+          <p class="section-intro">
+            Professional credentials, technical training
+            and ongoing development in cloud and AI technologies.
+          </p>
+        </div>
+
+
+        <!-- Existing credentials: verify titles and add PDF files -->
+
+        <div class="cert-group">
+
+          <h3>Microsoft Credentials</h3>
+
+          <div class="cert-list">
+
+            <div class="cert-item">
+              <div>
+                <strong>Microsoft Certified Solutions Developer (MCSD)</strong>
+                <small>Existing credential – add certificate PDF</small>
+              </div>
+
+              <a href="certificates/MCSD.pdf"
+                 target="_blank"
+                 rel="noopener">
+                View PDF &rarr;
+              </a>
+            </div>
+
+            <div class="cert-item">
+              <div>
+                <strong>Microsoft Certified Solutions Expert (MCSE)</strong>
+                <small>SharePoint – verify exact credential title</small>
+              </div>
+
+              <a href="certificates/MCSE.pdf"
+                 target="_blank"
+                 rel="noopener">
+                View PDF &rarr;
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+
+        <!-- AI professional development -->
+
+        <div class="cert-group">
+
+          <h3>AI & Cloud Professional Development</h3>
+
+          <div class="cert-list">
+
+            <div class="cert-item">
+              <div>
+                <strong>Microsoft Azure AI Apps & Agents Developer Associate</strong>
+                <small>AI-103 – Learning and exam preparation</small>
+              </div>
+              <span class="muted">In Progress</span>
+            </div>
+
+            <div class="cert-item">
+              <div>
+                <strong>AWS AI Practitioner Training</strong>
+                <small>Training course completed – not a certification</small>
+              </div>
+              <span class="muted">Completed</span>
+            </div>
+
+          </div>
+        </div>
+
+
+        <!-- Additional certificates -->
+
+        <div class="cert-group">
+
+          <h3>Additional Certificates & Documents</h3>
+
+          <p class="muted" style="font-size:13px; margin-bottom:16px;">
+            Add PDF certificates to the certificates folder
+            and create corresponding links below.
+          </p>
+
+          <div class="cert-list">
+
+            <!-- Example:
+            <div class="cert-item">
+              <div>
+                <strong>Certificate Name</strong>
+                <small>Issuing Organization · Year</small>
+              </div>
+              <a href="certificates/certificate-name.pdf"
+                 target="_blank" rel="noopener">
+                View PDF →
+              </a>
+            </div>
+            -->
+
+          </div>
+
+        </div>
+
+        <div class="development-note">
+          <strong>Continuous Learning</strong>
+          <br>
+          Actively expanding knowledge in Azure AI Foundry,
+          Retrieval-Augmented Generation, AI agents,
+          enterprise AI integration and cloud application development.
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =========================================
+         H. EDUCATION
+    ========================================== -->
+
+    <section class="section" id="education">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-label">06 / Academic Background</span>
+          <h2>Education</h2>
+        </div>
+
+        <div class="education-list">
+
+          <article class="education-item">
+            <h3>Master of Computer Engineering</h3>
+            <p>Mid Sweden University · Sundsvall, Sweden</p>
+          </article>
+
+          <article class="education-item">
+            <h3>Master of Computer Science</h3>
+            <p>International Islamic University · Islamabad, Pakistan</p>
+          </article>
+
+          <article class="education-item">
+            <h3>Bachelor of Science in Mathematics</h3>
+            <p>University of Peshawar · Pakistan</p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =========================================
+         I. CONTACT
+    ========================================== -->
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-label">07 / Get In Touch</span>
+          <h2>Let's Connect</h2>
+
+          <p class="section-intro">
+            Interested in professional opportunities,
+            software engineering, enterprise technology
+            and meaningful technical collaboration.
+          </p>
+        </div>
+
+        <div class="contact-content">
+
+          <div class="contact-details">
+
+            <a href="mailto:syed.ikramali@gmail.com">
+              syed.ikramali@gmail.com
+            </a>
+
+            <a href="https://github.com/syed-apps"
+               target="_blank"
+               rel="noopener">
+              GitHub Profile
+            </a>
+
+            <!-- Replace with your actual LinkedIn URL -->
+            <a href="https://www.linkedin.com/"
+               target="_blank"
+               rel="noopener">
+              LinkedIn Profile
+            </a>
+
+          </div>
+
+          <div class="contact-actions">
+            <a href="documents/Syed-Ikram-Ali-Resume.pdf"
+               target="_blank"
+               rel="noopener"
+               class="button">
+              Download Resume &darr;
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- =========================================
+       FOOTER
+  ========================================== -->
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+
+      <p>
+        &copy; <span id="currentYear">2026</span>
+        Syed Ikram Ali. All rights reserved.
+      </p>
+
+      <div class="footer-links">
+        <a href="#home">Back to Top &uarr;</a>
+
+        <a href="https://github.com/syed-apps"
+           target="_blank"
+           rel="noopener">
+          GitHub
+        </a>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- =========================================
+       JAVASCRIPT
+       Mobile navigation and current year
+  ========================================== -->
+
+  <script>
+
+    // Mobile navigation toggle
+
+    const menuToggle = document.getElementById("menuToggle");
+    const navigation = document.getElementById("mainNavigation");
+
+    menuToggle.addEventListener("click", function () {
+
+      const isOpen = navigation.classList.toggle("open");
+
+      menuToggle.setAttribute("aria-expanded", isOpen);
+
+      menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation menu" : "Open navigation menu"
+      );
+
+      menuToggle.textContent = isOpen ? "×" : "☰";
+
+    });
+
+
+    // Close navigation after selecting a section
+
+    navigation.querySelectorAll("a").forEach(function (link) {
+
+      link.addEventListener("click", function () {
+
+        navigation.classList.remove("open");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+        menuToggle.setAttribute("aria-label", "Open navigation menu");
+
+        menuToggle.textContent = "☰";
+
+      });
+
+    });
+
+
+    // Automatically update copyright year
+
+    document.getElementById("currentYear").textContent =
+      new Date().getFullYear();
+
+  </script>
+
 </body>
 </html>
