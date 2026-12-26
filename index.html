@@ -544,55 +544,27 @@ footer {
     }
 }
 
-    .certifications-section {
-    padding: 70px 8%;
-    background: #F4F7FB;
-}
-
-.section-heading {
-    text-align: center;
-    margin-bottom: 40px;
-}
-
-.certifications-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 25px;
-}
-
-.certificate-card {
+   .certificate-card {
     background: #FFFFFF;
     padding: 20px;
-    border: 1px solid #E2E8F0;
+    border: 1px solid #DCE3EC;
     border-radius: 10px;
 }
 
 .certificate-card h3 {
-    font-size: 16px;
     color: #1E293B;
+    font-size: 17px;
     margin-bottom: 15px;
 }
 
 .certificate-card iframe {
     width: 100%;
-    height: 480px;
+    height: 500px;
     border: 1px solid #E2E8F0;
     border-radius: 6px;
-}
-
-@media (max-width: 768px) {
-    .certifications-grid {
-        grid-template-columns: 1fr;
-    }
-}
-.certificate-card iframe {
     display: block;
-    width: 100%;
-    height: 500px;
-    border: 1px solid #DCE3EC;
-    border-radius: 8px;
-    background: #FFFFFF;
 }
+ 
     
 </style>
 </head>
@@ -1057,12 +1029,9 @@ footer {
     <h3>Machine Learning Certificate</h3>
 
     <iframe
-        src="https://docs.google.com/gview?embedded=1&url=https://raw.githubusercontent.com/syed-apps/syed-apps.github.io/main/certifications/Machine-Learning.pdf"
-        width="100%"
-        height="500"
-        style="border: none;"
-        loading="lazy"
-        title="Machine Learning Certificate">
+        src="/certifications/Machine-Learning.pdf"
+        title="Machine Learning Certificate"
+        loading="lazy">
     </iframe>
 </div>
 
