@@ -638,6 +638,178 @@ footer {
         height: 450px;
     }
 }
+    
+/* HERO DEVELOPER PROFILE */
+
+.hero {
+    padding: 65px 5%;
+    background: #F8FAFC;
+}
+
+.hero-inner {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 45px;
+    align-items: start;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* LEFT PROFILE */
+
+.hero-content h1 {
+    font-size: 42px;
+    font-weight: 750;
+    color: #0F172A;
+    margin-bottom: 12px;
+}
+
+.hero-content h1 span {
+    color: #2563EB;
+}
+
+.hero-content .role {
+    font-size: 19px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 22px;
+}
+
+.hero-content .intro {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #475569;
+    max-width: 750px;
+    margin-bottom: 20px;
+}
+
+.hero-content .location {
+    font-size: 14px;
+    color: #64748B;
+    margin-bottom: 30px;
+}
+
+/* PROFILE HIGHLIGHTS */
+
+.hero-highlights {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.hero-highlights div {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 17px;
+}
+
+.hero-highlights strong {
+    display: block;
+    font-size: 17px;
+    color: #1E40AF;
+    margin-bottom: 7px;
+}
+
+.hero-highlights span {
+    display: block;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #64748B;
+}
+
+/* RIGHT TECHNICAL SKILLS */
+
+.hero-skills {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+}
+
+.hero-skills h2 {
+    font-size: 21px;
+    color: #0F172A;
+    margin-bottom: 24px;
+    padding-bottom: 14px;
+    border-bottom: 2px solid #E2E8F0;
+}
+
+.skill-category {
+    margin-bottom: 22px;
+}
+
+.skill-category:last-child {
+    margin-bottom: 0;
+}
+
+.skill-category h3 {
+    font-size: 14px;
+    font-weight: 650;
+    color: #475569;
+    margin-bottom: 11px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill-tags span {
+    background: #EFF6FF;
+    color: #1D4ED8;
+    border: 1px solid #DBEAFE;
+    padding: 7px 11px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-highlights {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .hero {
+        padding: 40px 5%;
+    }
+
+    .hero-highlights {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content .role {
+        font-size: 16px;
+    }
+
+    .hero-skills {
+        padding: 20px;
+    }
+}
+
 
     
 </style>
@@ -666,51 +838,110 @@ footer {
 
 <!-- HERO -->
 
-<div class="hero">
+
+<!-- HERO / DEVELOPER PROFILE -->
+
+<section class="hero">
     <div class="container hero-inner">
 
-        <h1>Syed Ikram <span>Ali</span></h1>
+        <!-- LEFT: PROFESSIONAL INTRODUCTION -->
+        <div class="hero-content">
 
-        <p class="role">
-            Senior Software Developer | .NET | Azure | AI | Healthcare
-        </p>
+            <h1>Syed Ikram <span>Ali</span></h1>
 
-        <p class="intro">
-            Building reliable enterprise applications and healthcare
-            integration solutions. Experienced in the Microsoft
-            technology stack, cloud platforms and modern software
-            engineering, with a growing focus on Generative AI.
-        </p>
+            <p class="role">
+                Senior Software Developer | .NET | Azure | AI | Healthcare
+            </p>
 
-        <p class="location">
-            Mississauga, Ontario, Canada · 10+ Years of Software Development Experience
-        </p>
+            <p class="intro">
+                Building reliable enterprise applications and healthcare
+                integration solutions. Experienced in the Microsoft
+                technology stack, cloud platforms and modern software
+                engineering, with a growing focus on Generative AI.
+            </p>
+
+            <p class="location">
+                Mississauga, Ontario, Canada
+                · 10+ Years of Software Development Experience
+            </p>
+
+            <div class="hero-highlights">
+                <div>
+                    <strong>10+ Years</strong>
+                    <span>Software Development</span>
+                </div>
+
+                <div>
+                    <strong>Enterprise .NET</strong>
+                    <span>Application Development</span>
+                </div>
+
+                <div>
+                    <strong>Healthcare & AI</strong>
+                    <span>Integration & Innovation</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- RIGHT: TECHNICAL SKILLS -->
+        <aside class="hero-skills">
+
+            <h2>Technical Skills</h2>
+
+            <div class="skill-category">
+                <h3>Backend Development</h3>
+                <div class="skill-tags">
+                    <span>C#</span>
+                    <span>.NET</span>
+                    <span>ASP.NET Core</span>
+                    <span>Web API</span>
+                    <span>Entity Framework</span>
+                    <span>LINQ</span>
+                    <span>WCF</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>Cloud & Database</h3>
+                <div class="skill-tags">
+                    <span>Microsoft Azure</span>
+                    <span>Azure AI</span>
+                    <span>SQL Server</span>
+                    <span>Docker</span>
+                    <span>Git</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>Frontend Development</h3>
+                <div class="skill-tags">
+                    <span>Angular</span>
+                    <span>JavaScript</span>
+                    <span>TypeScript</span>
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>Healthcare & AI</h3>
+                <div class="skill-tags">
+                    <span>HL7</span>
+                    <span>FHIR</span>
+                    <span>DICOM</span>
+                    <span>RIS / PACS</span>
+                    <span>Generative AI</span>
+                    <span>RAG</span>
+                    <span>Azure AI Foundry</span>
+                </div>
+            </div>
+
+        </aside>
 
     </div>
-</div>
+</section>
 
-<!-- PROFILE HIGHLIGHTS -->
-
-<div class="profile-strip">
-    <div class="container profile-grid">
-
-        <div class="profile-item">
-            <strong>10+ Years</strong>
-            <span>Software Development</span>
-        </div>
-
-        <div class="profile-item">
-            <strong>Enterprise .NET</strong>
-            <span>Application Development</span>
-        </div>
-
-        <div class="profile-item">
-            <strong>Healthcare &amp; AI</strong>
-            <span>Integration and Emerging Technologies</span>
-        </div>
-
-    </div>
-</div>
 
 <main class="container">
 
