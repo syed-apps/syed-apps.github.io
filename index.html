@@ -544,27 +544,101 @@ footer {
     }
 }
 
-   .certificate-card {
+    
+/* Certifications Section */
+
+.certifications-section {
+    padding: 70px 5%;
+    background: #F8FAFC;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    color: #0F172A;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: #64748B;
+    font-size: 16px;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+/* Two-column certificate layout */
+
+.certificates-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Individual certificate card */
+
+.certificate-card {
     background: #FFFFFF;
-    padding: 20px;
-    border: 1px solid #DCE3EC;
-    border-radius: 10px;
+    padding: 22px;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.certificate-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.09);
 }
 
 .certificate-card h3 {
     color: #1E293B;
     font-size: 17px;
-    margin-bottom: 15px;
+    font-weight: 600;
+    margin: 0 0 16px;
+    min-height: 24px;
 }
+
+/* PDF preview */
 
 .certificate-card iframe {
     width: 100%;
-    height: 500px;
+    height: 480px;
     border: 1px solid #E2E8F0;
-    border-radius: 6px;
+    border-radius: 8px;
     display: block;
+    background: #F1F5F9;
 }
- 
+
+/* Tablet and mobile responsive */
+
+@media (max-width: 768px) {
+    .certificates-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .certifications-section {
+        padding: 45px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .certificate-card iframe {
+        height: 450px;
+    }
+}
+
     
 </style>
 </head>
@@ -762,7 +836,7 @@ footer {
     <!-- SKILLS -->
 
     <section class="section" id="skills">
-
+        
         <div class="section-heading">
             <h2>Technical Expertise</h2>
             <p>Technologies and engineering capabilities</p>
@@ -1017,40 +1091,121 @@ footer {
 
     </section>
 
-    <section>
-     <section id="certifications" class="certifications-section">
+    
+<section id="certifications" class="certifications-section">
 
     <div class="section-heading">
         <h2>Certifications & Achievements</h2>
-        <p>Professional certifications and continuous learning.</p>
+        <p>
+            Continuous learning and professional development in
+            Software Engineering, Cloud Computing, and Artificial Intelligence.
+        </p>
     </div>
 
-           <div class="certificate-card">
-    <h3>Machine Learning Certificate</h3>
-
-    <iframe
-        src="/certifications/Machine-Learning.pdf"
-        title="Machine Learning Certificate"
-        loading="lazy">
-    </iframe>
-</div>
-
-         
-
-         
+    <div class="certificates-grid">
 
         <div class="certificate-card">
-            <h3>.NET Development</h3>
-            <iframe src="certificates/dotnet-certification.pdf"></iframe>
+            <h3>Machine Learning Certificate</h3>
+            <iframe src="/certifications/Machine-Learning.pdf"
+                    title="Machine Learning Certificate"
+                    loading="lazy"></iframe>
         </div>
 
-        <!-- Add remaining PDF certificates here -->
+        <div class="certificate-card">
+            <h3>Developing Generative Artificial Intelligence Solutions</h3>
+            <iframe src="/certifications/4.pdf"
+                    title="AWS AI Practitioner"
+                    loading="lazy"></iframe>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Certificate 03</h3>
+            <iframe src="/certifications/5.pdf"
+                    title="Certificate 03"
+                    loading="lazy"></iframe>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Certificate 04</h3>
+            <iframe src="/certifications/6.pdf"
+                    title="Certificate 04"
+                    loading="lazy"></iframe>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Certificate 05</h3>
+            <iframe src="/certifications/7.pdf"
+                    title="Certificate 05"
+                    loading="lazy"></iframe>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Certificate 06</h3>
+            <iframe src="/certifications/8.pdf"
+                    title="Certificate 06"
+                    loading="lazy"></iframe>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Certificate 07</h3>
+            <iframe src="/certifications/9.pdf"
+                    title="Certificate 07"
+                    loading="lazy"></iframe>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Certificate 08</h3>
+            <iframe src="/certifications/10.pdf"
+                    title="Certificate 08"
+                    loading="lazy"></iframe>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Certificate 09</h3>
+            <iframe src="/certifications/11.pdf"
+                    title="Certificate 09"
+                    loading="lazy"></iframe>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Certificate 10</h3>
+            <iframe src="/certifications/12.pdf"
+                    title="Certificate 10"
+                    loading="lazy"></iframe>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Certificate 11</h3>
+            <iframe src="/certifications/92f914aa-ec68-4f40-b013-9d35002b2a26.pdf"
+                    title="Certificate 11"
+                    loading="lazy"></iframe>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Developing Generative AI Solution</h3>
+            <iframe src="/certifications/Developing Generative AI Solution.pdf"
+                    title="Certificate 12"
+                    loading="lazy"></iframe>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Generative Ai solution</h3>
+            <iframe src="/certifications/Generative Ai solution.pdf"
+                    title="Certificate 13"
+                    loading="lazy"></iframe>
+        </div>
+
+         
+
+         
 
     </div>
 
 </section>
+
+     
         
-    </section>
+    
 
 </main>
 
