@@ -804,6 +804,141 @@ footer {
         box-shadow: none;
     }
 }
+
+/* ==========================================
+   AI DEVELOPMENT
+   MIDNIGHT BLUE — EXECUTIVE THEME
+========================================== */
+
+.ai-development {
+    background: linear-gradient(145deg, #172e49, #142941);
+    border: 1px solid #294563;
+    border-radius: 12px;
+    padding: 34px 36px;
+    box-shadow: 0 10px 28px rgba(15, 35, 58, .12);
+}
+
+.ai-development .section-heading h2 {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -.5px;
+}
+
+.ai-development .section-heading p {
+    color: #afc3d9;
+    font-size: 12.5px;
+}
+
+.ai-development .section-heading::after {
+    background: #65a9e5;
+}
+
+/* Featured Microsoft certification */
+
+.ai-certification {
+    margin-bottom: 23px;
+    padding: 21px 24px;
+    background: linear-gradient(115deg, #24496c, #1d3c5b);
+    border: 1px solid #456b8e;
+    border-left: 4px solid #75b9ed;
+    border-radius: 9px;
+}
+
+.ai-certification-label {
+    margin-bottom: 8px;
+    color: #8fc5f2;
+    font-size: 10px;
+    font-weight: 750;
+    letter-spacing: 1.5px;
+}
+
+.ai-certification h3 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 17px;
+    line-height: 1.5;
+    font-weight: 700;
+    letter-spacing: -.2px;
+}
+
+.ai-certification p {
+    margin: 8px 0 0;
+    color: #bfd3e7;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: .15px;
+}
+
+/* AI capability rows */
+
+.ai-capabilities {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.ai-capability {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 17px 18px;
+    background: #213f60;
+    border: 1px solid #355575;
+    border-radius: 9px;
+    transition: background .2s ease, border-color .2s ease;
+}
+
+.ai-capability:hover {
+    background: #264867;
+    border-color: #5885ae;
+}
+
+.ai-number {
+    flex-shrink: 0;
+    padding-top: 2px;
+    color: #79b9ec;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: .5px;
+}
+
+.ai-capability h3 {
+    margin: 0 0 5px;
+    color: #eaf3fc;
+    font-size: 12.5px;
+    font-weight: 700;
+}
+
+.ai-capability p {
+    margin: 0;
+    color: #c1d1e1;
+    font-size: 11px;
+    line-height: 1.75;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    .ai-development {
+        padding: 25px 20px;
+    }
+
+    .ai-capabilities {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .ai-certification {
+        padding: 18px;
+    }
+
+    .ai-certification h3 {
+        font-size: 15px;
+    }
+}
+
+    
 </style>
 </head>
 
@@ -1059,36 +1194,83 @@ footer {
          AI DEVELOPMENT
     ======================================= -->
 
-    <section class="section" id="ai-projects">
+    
+<section class="section ai-development" id="ai-projects">
 
-        <div class="section-heading">
-            <h2>AI Development</h2>
-            <p>Intelligent applications and AI-powered solutions</p>
+    <div class="section-heading">
+        <h2>Artificial Intelligence &amp; Generative AI</h2>
+        <p>AI application development, intelligent agents and Azure AI technologies</p>
+    </div>
+
+    <!-- Featured Certification -->
+
+    <div class="ai-certification">
+
+        <div class="ai-certification-label">
+            MICROSOFT CERTIFIED
         </div>
 
-        <ul class="project-list">
-            <li>
-                Generative AI applications and intelligent agents
-                using Azure AI Foundry.
-            </li>
+        <h3>
+            Microsoft Certified: Azure AI Apps and Agents Developer Associate
+        </h3>
 
-            <li>
-                AI agent tool integration using MCP, function calling
-                and external APIs.
-            </li>
+        <p>
+            Generative AI · AI Agents · RAG · Azure AI Foundry
+        </p>
 
-            <li>
-                RAG pipelines with embeddings, vector/hybrid search
-                and Azure AI Search.
-            </li>
+    </div>
 
-            <li>
-                Hands-on solutions using Azure AI for computer vision,
-                text analysis and information extraction.
-            </li>
-        </ul>
+    <!-- AI Development Capabilities -->
 
-    </section>
+    <div class="ai-capabilities">
+
+        <div class="ai-capability">
+            <span class="ai-number">01</span>
+            <div>
+                <h3>Generative AI Applications</h3>
+                <p>
+                    Developing intelligent applications and AI-powered
+                    solutions using Azure AI Foundry and OpenAI.
+                </p>
+            </div>
+        </div>
+
+        <div class="ai-capability">
+            <span class="ai-number">02</span>
+            <div>
+                <h3>AI Agents &amp; Tool Integration</h3>
+                <p>
+                    Exploring agent-based workflows, MCP, function calling
+                    and integration with external APIs and tools.
+                </p>
+            </div>
+        </div>
+
+        <div class="ai-capability">
+            <span class="ai-number">03</span>
+            <div>
+                <h3>Retrieval-Augmented Generation (RAG)</h3>
+                <p>
+                    Building RAG pipelines using embeddings, vector and
+                    hybrid search, and Azure AI Search.
+                </p>
+            </div>
+        </div>
+
+        <div class="ai-capability">
+            <span class="ai-number">04</span>
+            <div>
+                <h3>Azure AI Services</h3>
+                <p>
+                    Hands-on exploration of computer vision, text analysis
+                    and intelligent information extraction.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
 
     <!-- ======================================
          ENTERPRISE PROJECTS
