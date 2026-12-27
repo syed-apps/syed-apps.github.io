@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -22,383 +23,241 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-
 :root {
-  --navy: #172b4d;
-  --navy-deep: #10213a;
-  --blue: #2864a8;
-  --blue-soft: #edf4fb;
-  --ink: #243247;
-  --muted: #64748b;
-  --surface: #ffffff;
-  --page: #f4f7fb;
-  --line: #e2e8f0;
-  --shadow: 0 8px 28px rgba(23, 43, 77, .055);
-  --radius: 12px;
-  --max-width: 1120px;
+    --navy: #172b4d;
+    --navy-deep: #10213a;
+    --blue: #2864a8;
+    --blue-light: #65a9e5;
+    --ink: #243247;
+    --muted: #64748b;
+    --surface: #ffffff;
+    --page: #f4f7fb;
+    --line: #e2e8f0;
+    --shadow: 0 8px 28px rgba(23, 43, 77, .055);
+    --radius: 12px;
+    --max-width: 1120px;
 }
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+}
+
 body {
-  margin: 0;
-  background: var(--page);
-  color: var(--ink);
-  font-family: Inter, "Segoe UI", Arial, sans-serif;
-  font-size: 15px;
-  line-height: 1.72;
-  -webkit-font-smoothing: antialiased;
+    margin: 0;
+    background: var(--page);
+    color: var(--ink);
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
 }
-a { color: inherit; text-decoration: none; }
-a:focus-visible { outline: 3px solid #8bb9e8; outline-offset: 3px; border-radius: 4px; }
-.container { width: min(var(--max-width), calc(100% - 48px)); margin-inline: auto; }
 
-/* Navigation */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:focus-visible {
+    outline: 3px solid #8bb9e8;
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+.container {
+    width: min(var(--max-width), calc(100% - 48px));
+    margin-inline: auto;
+}
+
+/* ==========================================
+   NAVIGATION
+========================================== */
+
 header {
-  position: sticky;
-  top: 0;
-  z-index: 20;
-  background: rgba(16, 33, 58, .97);
-  color: #fff;
-  box-shadow: 0 2px 12px rgba(10, 25, 45, .12);
-  backdrop-filter: blur(12px);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(16, 33, 58, .97);
+    color: #fff;
+    box-shadow: 0 2px 12px rgba(10, 25, 45, .12);
+    backdrop-filter: blur(12px);
 }
+
 .navbar {
-  min-height: 70px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-}
-.logo { color: #fff; font-size: 18px; font-weight: 800; letter-spacing: 1.2px; }
-.logo span { color: #8db9e8; }
-nav { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 24px; }
-nav a { color: #d3deeb; font-size: 13px; font-weight: 550; transition: color .18s ease; }
-nav a:hover { color: #fff; }
-
-/* Intro */
-.hero {
-  padding: 68px 0 58px;
-  background: linear-gradient(135deg, #f8fafc 0%, #edf3fa 100%);
-  border-bottom: 1px solid #e4ebf3;
-}
-.hero-inner {
-  display: grid;
-  grid-template-columns: minmax(0, 1.7fr) minmax(280px, .8fr);
-  align-items: start;
-  gap: 42px;
-  max-width: var(--max-width);
-  margin: 0 auto;
-}
-.hero-content h1 {
-  margin: 0 0 10px;
-  color: var(--navy-deep);
-  font-size: clamp(36px, 5vw, 48px);
-  line-height: 1.12;
-  letter-spacing: -1.8px;
-  font-weight: 750;
-}
-.hero-content h1 span { color: var(--blue); }
-.hero-content .role {
-  margin: 0 0 18px;
-  color: #40536d;
-  font-size: clamp(17px, 2.2vw, 20px);
-  font-weight: 600;
-  line-height: 1.5;
-}
-.hero-content .intro {
-  max-width: 720px;
-  margin: 0 0 16px;
-  color: #526176;
-  font-size: 15px;
-  line-height: 1.85;
-}
-.hero-content .location { margin: 0; color: var(--muted); font-size: 13px; }
-.hero-highlights {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
-  margin-top: 28px;
-}
-.hero-highlights div {
-  padding: 15px 16px;
-  background: rgba(255,255,255,.85);
-  border: 1px solid #dfe7f0;
-  border-radius: 9px;
-}
-.hero-highlights strong { display: block; margin-bottom: 4px; color: var(--blue); font-size: 15px; }
-.hero-highlights span { display: block; color: var(--muted); font-size: 12px; line-height: 1.5; }
-.hero-skills {
-  position: relative;
-  overflow: hidden;
-  padding: 25px;
-  color: #f4f8ff;
-  background: linear-gradient(145deg, #183b63 0%, #102b4b 58%, #0d223d 100%);
-  border: 1px solid #244b73;
-  border-radius: var(--radius);
-  box-shadow: 0 14px 34px rgba(16, 43, 75, .18);
-}
-.hero-skills::before {
-  content: "";
-  position: absolute;
-  top: -68px;
-  right: -58px;
-  width: 190px;
-  height: 190px;
-  border: 1px solid rgba(164, 202, 240, .14);
-  border-radius: 50%;
-  box-shadow: 0 0 0 22px rgba(164, 202, 240, .035), 0 0 0 46px rgba(164, 202, 240, .025);
-  pointer-events: none;
-}
-.hero-skills h2 {
-  position: relative;
-  margin: 0 0 20px;
-  padding-bottom: 14px;
-  color: #ffffff;
-  border-bottom: 1px solid rgba(194, 218, 242, .22);
-  font-size: 19px;
-  letter-spacing: -.2px;
-}
-.hero-skills h2::after {
-  content: "";
-  position: absolute;
-  bottom: -1px;
-  left: 0;
-  width: 42px;
-  height: 2px;
-  background: #78b6ee;
-  border-radius: 2px;
-}
-.skill-category { position: relative; margin-bottom: 20px; }
-.skill-category:last-child { margin-bottom: 0; }
-.skill-category h3 { margin: 0 0 9px; color: #b9cde2; font-size: 12px; font-weight: 700; }
-.skill-tags, .tags { display: flex; flex-wrap: wrap; gap: 7px; }
-.hero-skills .skill-tags span {
-  display: inline-flex;
-  align-items: center;
-  padding: 6px 10px;
-  color: #e8f3ff;
-  background: rgba(111, 166, 219, .14);
-  border: 1px solid rgba(154, 195, 234, .27);
-  border-radius: 6px;
-  font-size: 11px;
-  font-weight: 600;
-  line-height: 1.5;
-  transition: background .18s ease, border-color .18s ease;
-}
-.hero-skills .skill-tags span:hover {
-  background: rgba(111, 166, 219, .25);
-  border-color: rgba(177, 213, 246, .48);
-}
-
-/* Main sections */
-main { padding: 42px 0 48px; }
-.section {
-  margin-bottom: 22px;
-  padding: 32px 36px;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow);
-}
-.section-heading { margin-bottom: 22px; text-align: left; }
-.section-heading h2 {
-  margin: 0;
-  color: var(--navy);
-  font-size: 22px;
-  line-height: 1.35;
-  letter-spacing: -.45px;
-  font-weight: 720;
-}
-.section-heading p { margin: 5px 0 0; color: var(--muted); font-size: 13px; }
-.section-heading::after {
-  content: "";
-  display: block;
-  width: 38px;
-  height: 3px;
-  margin-top: 13px;
-  background: var(--blue);
-  border-radius: 3px;
-}
-.about-text { color: #526176; line-height: 1.9; }
-
-/* Career timeline */
-.timeline { margin-left: 6px; padding-left: 25px; border-left: 2px solid var(--line); }
-.experience-item { position: relative; padding-bottom: 27px; }
-.experience-item:last-child { padding-bottom: 0; }
-.experience-item::before {
-  content: "";
-  position: absolute;
-  top: 7px;
-  left: -33px;
-  width: 10px;
-  height: 10px;
-  background: #fff;
-  border: 3px solid var(--blue);
-  border-radius: 50%;
-}
-h3 { margin: 0; color: var(--navy); font-size: 15px; font-weight: 700; }
-.meta { margin: 4px 0 10px; color: var(--blue); font-size: 12px; font-weight: 650; }
-ul { padding-left: 19px; color: #56657a; }
-li { padding: 2px 0; font-size: 13px; }
-li::marker { color: #5684b6; }
-
-/* Technical expertise */
-#skills { background: #f8fafd; }
-.skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 15px; padding: 0; }
-.skill-group {
-  padding: 19px;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: 9px;
-}
-.skill-group h3 { margin-bottom: 11px; font-size: 14px; }
-.tag { color: #4b5e76; background: #f6f8fb; border-color: #e5ebf2; font-weight: 500; }
-
-/* Projects and lists */
-.projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-.project-card {
-  padding: 20px;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: 9px;
-  transition: border-color .18s ease, transform .18s ease, box-shadow .18s ease;
-}
-.project-card:hover { transform: translateY(-2px); border-color: #b9cde2; box-shadow: 0 8px 20px rgba(23,43,77,.06); }
-.project-card p { margin: 8px 0 0; color: var(--muted); font-size: 12px; line-height: 1.8; }
-.project-card .project-tech { margin-top: 13px; color: var(--blue); font-size: 11px !important; font-weight: 650; }
-.simple-list { padding: 0; list-style: none; }
-.simple-list li { padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
-.simple-list li:last-child { border-bottom: 0; }
-.simple-list strong { color: var(--navy); }
-
-/* Contact and certificates */
-.contact {
-  margin-bottom: 22px;
-  padding: 32px 36px;
-  color: #fff;
-  background: var(--navy-deep);
-  border-radius: var(--radius);
-}
-.contact h2 { margin: 0; color: #fff; font-size: 23px; }
-.contact p { margin: 8px 0 20px; color: #c2cfdf; font-size: 13px; }
-.contact-links { display: flex; flex-wrap: wrap; gap: 9px; }
-.contact-links a {
-  padding: 8px 14px;
-  color: #fff;
-  border: 1px solid #61748e;
-  border-radius: 6px;
-  font-size: 12px;
-  transition: background .18s ease;
-}
-.contact-links a:hover { background: #263e60; }
-.certifications-section {
-  padding: 38px 28px;
-  background: #f8fafd;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-}
-.certifications-section .section-heading { text-align: center; }
-.certifications-section .section-heading h2 { color: var(--navy); font-size: 24px; }
-.certifications-section .section-heading p { max-width: 700px; margin: 7px auto 0; line-height: 1.7; }
-.certifications-section .section-heading::after { margin: 14px auto 0; }
-.certificates-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
-  max-width: 100%;
-  margin: 0 auto;
-}
-.certificate-card {
-  min-width: 0;
-  padding: 17px;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: 9px;
-  box-shadow: 0 3px 12px rgba(23,43,77,.035);
-  transition: box-shadow .2s ease, border-color .2s ease;
-}
-.certificate-card:hover { border-color: #c4d4e6; box-shadow: 0 8px 22px rgba(23,43,77,.07); }
-.certificate-card h3, .certificate-card h4, .certificate-card h5 {
-  min-height: 24px;
-  margin: 0 0 13px;
-  color: var(--navy);
-  font-size: 14px;
-  line-height: 1.5;
-  font-weight: 650;
-}
-.certificate-card iframe {
-  display: block;
-  width: 100%;
-  height: 430px;
-  background: #f1f5f9;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-}
-footer { padding: 24px 0 32px; color: #8290a2; text-align: center; font-size: 11px; }
-
-/* Responsive */
-@media (max-width: 900px) {
-  .hero-inner { grid-template-columns: 1fr; gap: 26px; }
-  .hero-skills { max-width: none; }
-}
-@media (max-width: 700px) {
-  .container { width: min(100% - 32px, var(--max-width)); }
-  .navbar { align-items: flex-start; flex-direction: column; gap: 10px; padding: 15px 0; }
-  nav { gap: 8px 16px; }
-  .hero { padding: 42px 0; }
-  .hero-highlights { grid-template-columns: 1fr; }
-  main { padding: 25px 0 32px; }
-  .section { padding: 25px 21px; }
-  .skills-grid, .projects-grid, .certificates-grid { grid-template-columns: 1fr; }
-  .contact { padding: 27px 22px; }
-  .certifications-section { padding: 28px 16px; }
-  .certificate-card iframe { height: 420px; }
-}
-@media (max-width: 420px) {
-  .hero-content h1 { font-size: 34px; }
-  .hero-content .role { font-size: 16px; }
-  .hero-skills { padding: 19px; }
-  nav a { font-size: 12px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after { transition: none !important; }
-}
-@media print {
-  body { background: #fff; }
-  header { position: static; background: var(--navy-deep); }
-  nav, .actions { display: none; }
-  .hero { padding: 28px 0; }
-  main { padding: 18px 0; }
-  .section, .contact, .certificate-card { break-inside: avoid; box-shadow: none; }
-}
-
-  .skill-tags2 {
+    min-height: 68px;
     display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.logo {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: #8db9e8;
+}
+
+nav {
+    display: flex;
+    align-items: center;
     flex-wrap: wrap;
-    gap: 8px 16px;
-    margin-top: 10px;
+    gap: 8px 19px;
 }
 
-.skill-tags2 span {
-    font-size: 13px;
-    font-weight: 500;
-    color: #c7d8ed;
-    padding: 0;
-    background: transparent;
-    border: none;
-    border-radius: 0;
-    letter-spacing: 0.2px;
+nav a {
+    color: #d3deeb;
+    font-size: 12px;
+    font-weight: 550;
+    transition: color .18s ease;
 }
 
-.skill-tags2 span:not(:last-child)::after {
-    content: "•";
-    color: #5b9bd5;
-    margin-left: 16px;
+nav a:hover {
+    color: #fff;
 }
-  .expertise-item {
-    margin-bottom: 12px;
-    padding-bottom: 11px;
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.hero {
+    padding: 65px 0 55px;
+    background: linear-gradient(135deg, #f8fafc 0%, #edf3fa 100%);
+    border-bottom: 1px solid #e4ebf3;
+}
+
+.hero-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) minmax(280px, .8fr);
+    align-items: start;
+    gap: 42px;
+}
+
+.hero-content h1 {
+    margin: 0 0 10px;
+    color: var(--navy-deep);
+    font-size: clamp(36px, 5vw, 48px);
+    line-height: 1.12;
+    letter-spacing: -1.8px;
+    font-weight: 750;
+}
+
+.hero-content h1 span {
+    color: var(--blue);
+}
+
+.hero-content .role {
+    margin: 0 0 12px;
+    color: #40536d;
+    font-size: clamp(17px, 2.2vw, 20px);
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.hero-content .location {
+    margin: 0 0 19px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.hero-content .intro {
+    max-width: 700px;
+    margin: 0 0 16px;
+    color: #526176;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.hero-highlights {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 11px;
+    margin-top: 27px;
+}
+
+.hero-highlights div {
+    padding: 14px 15px;
+    background: rgba(255,255,255,.85);
+    border: 1px solid #dfe7f0;
+    border-radius: 9px;
+}
+
+.hero-highlights strong {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--blue);
+    font-size: 14px;
+}
+
+.hero-highlights span {
+    display: block;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* Hero technical card */
+
+.hero-skills {
+    position: relative;
+    overflow: hidden;
+    padding: 25px;
+    color: #f4f8ff;
+    background: linear-gradient(145deg, #183b63 0%, #102b4b 58%, #0d223d 100%);
+    border: 1px solid #244b73;
+    border-radius: var(--radius);
+    box-shadow: 0 14px 34px rgba(16, 43, 75, .18);
+}
+
+.hero-skills::before {
+    content: "";
+    position: absolute;
+    top: -68px;
+    right: -58px;
+    width: 190px;
+    height: 190px;
+    border: 1px solid rgba(164, 202, 240, .14);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 22px rgba(164, 202, 240, .035),
+        0 0 0 46px rgba(164, 202, 240, .025);
+    pointer-events: none;
+}
+
+.hero-skills h2 {
+    position: relative;
+    margin: 0 0 19px;
+    padding-bottom: 14px;
+    color: #fff;
+    border-bottom: 1px solid rgba(194, 218, 242, .22);
+    font-size: 18px;
+    letter-spacing: -.2px;
+}
+
+.hero-skills h2::after {
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 42px;
+    height: 2px;
+    background: #78b6ee;
+    border-radius: 2px;
+}
+
+.expertise-item {
+    position: relative;
+    margin-bottom: 15px;
+    padding-bottom: 14px;
     border-bottom: 1px solid rgba(194, 218, 242, .15);
 }
 
@@ -408,17 +267,16 @@ footer { padding: 24px 0 32px; color: #8290a2; text-align: center; font-size: 11
     border-bottom: none;
 }
 
-.expertise-label {
-    display: block;
-    margin-bottom: 2px;
-    color: #8db9e8;
-    font-size: 9px;
-    font-weight: 650;
-    letter-spacing: .8px;
+.expertise-number {
+    margin-bottom: 3px;
+    color: #79b9ec;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
 }
 
 .expertise-item h3 {
-    margin: 0 0 2px;
+    margin: 0 0 3px;
     color: #f2f6fb;
     font-size: 12px;
     font-weight: 650;
@@ -428,17 +286,532 @@ footer { padding: 24px 0 32px; color: #8290a2; text-align: center; font-size: 11
     margin: 0;
     color: #c1d0e1;
     font-size: 10.5px;
-    line-height: 1.6;
-    font-weight: 400;
+    line-height: 1.7;
 }
 
+/* ==========================================
+   MAIN SECTIONS
+========================================== */
 
+main {
+    padding: 40px 0 48px;
+}
+
+.section {
+    margin-bottom: 22px;
+    padding: 30px 34px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.section-heading {
+    margin-bottom: 21px;
+    text-align: left;
+}
+
+.section-heading h2 {
+    margin: 0;
+    color: var(--navy);
+    font-size: 21px;
+    line-height: 1.35;
+    letter-spacing: -.45px;
+    font-weight: 720;
+}
+
+.section-heading p {
+    margin: 5px 0 0;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.section-heading::after {
+    content: "";
+    display: block;
+    width: 38px;
+    height: 3px;
+    margin-top: 12px;
+    background: var(--blue);
+    border-radius: 3px;
+}
+
+.about-text {
+    color: #526176;
+    font-size: 13px;
+    line-height: 1.95;
+}
+
+/* ==========================================
+   EXPERIENCE TIMELINE
+========================================== */
+
+.timeline {
+    margin-left: 6px;
+    padding-left: 25px;
+    border-left: 2px solid var(--line);
+}
+
+.experience-item {
+    position: relative;
+    padding-bottom: 27px;
+}
+
+.experience-item:last-child {
+    padding-bottom: 0;
+}
+
+.experience-item::before {
+    content: "";
+    position: absolute;
+    top: 7px;
+    left: -33px;
+    width: 10px;
+    height: 10px;
+    background: #fff;
+    border: 3px solid var(--blue);
+    border-radius: 50%;
+}
+
+h3 {
+    margin: 0;
+    color: var(--navy);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.meta {
+    margin: 4px 0 10px;
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 650;
+}
+
+ul {
+    padding-left: 19px;
+    color: #56657a;
+}
+
+li {
+    padding: 2px 0;
+    font-size: 12.5px;
+}
+
+li::marker {
+    color: #5684b6;
+}
+
+/* ==========================================
+   PROJECTS
+========================================== */
+
+.project-list {
+    padding-left: 20px;
+    color: #56657a;
+}
+
+.project-list li {
+    padding: 7px 0;
+    line-height: 1.8;
+    font-size: 12.5px;
+}
+
+.project-list strong {
+    color: #243b59;
+    font-weight: 700;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 13px;
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.project-link:hover {
+    color: #174b83;
+    text-decoration: underline;
+}
+
+/* ==========================================
+   TECHNICAL EXPERTISE
+   MIDNIGHT BLUE — EXECUTIVE THEME
+========================================== */
+
+#skills {
+    background: linear-gradient(145deg, #172e49, #142941);
+    border: 1px solid #294563;
+    border-radius: 12px;
+    padding: 34px 36px;
+    box-shadow: 0 10px 28px rgba(15, 35, 58, .12);
+}
+
+#skills .section-heading {
+    margin-bottom: 26px;
+}
+
+#skills .section-heading h2 {
+    color: #fff;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -.55px;
+}
+
+#skills .section-heading p {
+    color: #afc3d9;
+    font-size: 12.5px;
+}
+
+#skills .section-heading::after {
+    width: 42px;
+    height: 3px;
+    margin-top: 13px;
+    background: #65a9e5;
+    border-radius: 3px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.skill-group {
+    padding: 20px 21px;
+    background: #213f60;
+    border: 1px solid #355575;
+    border-radius: 9px;
+    transition: background .2s ease, border-color .2s ease;
+}
+
+.skill-group:hover {
+    background: #264867;
+    border-color: #5885ae;
+}
+
+#skills .skill-group h3 {
+    margin: 0 0 12px;
+    color: #eaf3fc;
+    font-size: 13.5px;
+    font-weight: 700;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px 0;
+    line-height: 1.8;
+}
+
+.tag {
+    display: inline;
+    padding: 0;
+    margin: 0;
+    color: #c1d1e1;
+    background: transparent;
+    border: none;
+    font-size: 11.7px;
+    font-weight: 450;
+    line-height: 1.85;
+}
+
+#skills .tag:not(:last-child)::after {
+    content: "·";
+    color: #79b9ec;
+    font-weight: 700;
+    margin: 0 7px;
+}
+
+/* ==========================================
+   CERTIFICATION SUMMARY
+========================================== */
+
+.simple-list {
+    padding: 0;
+    list-style: none;
+}
+
+.simple-list li {
+    padding: 11px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 12.5px;
+}
+
+.simple-list li:last-child {
+    border-bottom: 0;
+}
+
+.simple-list strong {
+    color: var(--navy);
+}
+
+/* ==========================================
+   CERTIFICATE PREVIEWS
+========================================== */
+
+.certifications-section {
+    margin-bottom: 22px;
+    padding: 34px 28px;
+    background: #f8fafd;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+}
+
+.certifications-section .section-heading {
+    text-align: center;
+}
+
+.certifications-section .section-heading h2 {
+    color: var(--navy);
+    font-size: 23px;
+}
+
+.certifications-section .section-heading p {
+    max-width: 700px;
+    margin: 7px auto 0;
+    line-height: 1.7;
+}
+
+.certifications-section .section-heading::after {
+    margin: 14px auto 0;
+}
+
+.certificates-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.certificate-card {
+    min-width: 0;
+    padding: 16px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    box-shadow: 0 3px 12px rgba(23,43,77,.035);
+    transition: box-shadow .2s ease, border-color .2s ease;
+}
+
+.certificate-card:hover {
+    border-color: #c4d4e6;
+    box-shadow: 0 8px 22px rgba(23,43,77,.07);
+}
+
+.certificate-card h3,
+.certificate-card h4,
+.certificate-card h5 {
+    min-height: 24px;
+    margin: 0 0 12px;
+    color: var(--navy);
+    font-size: 12.5px;
+    line-height: 1.5;
+    font-weight: 650;
+}
+
+.certificate-card iframe {
+    display: block;
+    width: 100%;
+    height: 390px;
+    background: #f1f5f9;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+}
+
+/* ==========================================
+   CONTACT
+========================================== */
+
+.contact {
+    margin-bottom: 22px;
+    padding: 32px 36px;
+    color: #fff;
+    background: var(--navy-deep);
+    border-radius: var(--radius);
+}
+
+.contact h2 {
+    margin: 0;
+    color: #fff;
+    font-size: 22px;
+}
+
+.contact p {
+    margin: 8px 0 20px;
+    color: #c2cfdf;
+    font-size: 12.5px;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.contact-links a {
+    padding: 8px 14px;
+    color: #fff;
+    border: 1px solid #61748e;
+    border-radius: 6px;
+    font-size: 11.5px;
+    transition: background .18s ease;
+}
+
+.contact-links a:hover {
+    background: #263e60;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer {
+    padding: 24px 0 32px;
+    color: #8290a2;
+    text-align: center;
+    font-size: 11px;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 900px) {
+    .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 26px;
+    }
+
+    .hero-skills {
+        max-width: none;
+    }
+}
+
+@media (max-width: 700px) {
+    .container {
+        width: min(100% - 32px, var(--max-width));
+    }
+
+    .navbar {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+        padding: 14px 0;
+    }
+
+    nav {
+        gap: 8px 15px;
+    }
+
+    .hero {
+        padding: 42px 0;
+    }
+
+    .hero-highlights {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 25px 0 32px;
+    }
+
+    .section {
+        padding: 24px 20px;
+    }
+
+    .skills-grid,
+    .certificates-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #skills {
+        padding: 25px 20px;
+    }
+
+    #skills .skill-group {
+        padding: 17px 18px;
+    }
+
+    .contact {
+        padding: 27px 22px;
+    }
+
+    .certifications-section {
+        padding: 28px 16px;
+    }
+
+    .certificate-card iframe {
+        height: 420px;
+    }
+}
+
+@media (max-width: 420px) {
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content .role {
+        font-size: 16px;
+    }
+
+    .hero-skills {
+        padding: 19px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+}
+
+/* Accessibility and printing */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        transition: none !important;
+    }
+}
+
+@media print {
+    body {
+        background: #fff;
+    }
+
+    header {
+        position: static;
+        background: var(--navy-deep);
+    }
+
+    nav {
+        display: none;
+    }
+
+    .hero {
+        padding: 28px 0;
+    }
+
+    main {
+        padding: 18px 0;
+    }
+
+    .section,
+    .contact,
+    .certificate-card {
+        break-inside: avoid;
+        box-shadow: none;
+    }
+}
 </style>
 </head>
 
 <body>
 
-<!-- NAVIGATION -->
+<!-- ==========================================
+     NAVIGATION
+========================================== -->
 
 <header>
     <div class="container navbar">
@@ -448,24 +821,24 @@ footer { padding: 24px 0 32px; color: #8290a2; text-align: center; font-size: 11
         <nav aria-label="Main navigation">
             <a href="#about">About</a>
             <a href="#experience">Experience</a>
+            <a href="#ai-projects">AI Development</a>
+            <a href="#enterprise-projects">Projects</a>
             <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
             <a href="#education">Education</a>
+            <a href="#certifications">Certifications</a>
             <a href="#contact">Contact</a>
         </nav>
 
     </div>
 </header>
 
-<!-- HERO -->
-
-
-<!-- HERO / DEVELOPER PROFILE -->
+<!-- ==========================================
+     HERO / PROFESSIONAL INTRODUCTION
+========================================== -->
 
 <section class="hero">
     <div class="container hero-inner">
 
-        <!-- LEFT: PROFESSIONAL INTRODUCTION -->
         <div class="hero-content">
 
             <h1>Syed Ikram <span>Ali</span></h1>
@@ -473,10 +846,10 @@ footer { padding: 24px 0 32px; color: #8290a2; text-align: center; font-size: 11
             <p class="role">
                 Senior Software Developer | .NET | Azure | AI
             </p>
+
             <p class="location">
-              <span> Mississauga, Ontario, Canada </span>  
-             </p>
-           <br>
+                Mississauga, Ontario, Canada
+            </p>
 
             <p class="intro">
                 Building reliable enterprise applications and healthcare
@@ -484,11 +857,11 @@ footer { padding: 24px 0 32px; color: #8290a2; text-align: center; font-size: 11
                 technology stack, cloud platforms and modern software
                 engineering, with a growing focus on Generative AI.
             </p>
-          
 
             <div class="hero-highlights">
+
                 <div>
-                    <strong> 10+ Years</strong>
+                    <strong>10+ Years</strong>
                     <span>Software Development</span>
                 </div>
 
@@ -501,47 +874,45 @@ footer { padding: 24px 0 32px; color: #8290a2; text-align: center; font-size: 11
                     <strong>AI Engineering</strong>
                     <span>Azure AI Foundry Platform</span>
                 </div>
+
             </div>
 
         </div>
-      
 
-        <!-- RIGHT: TECHNICAL SKILLS -->
-        
- 
-<aside class="hero-skills">
+        <!-- HERO TECHNICAL EXPERTISE -->
 
-    <h2>What I Work With</h2>
+        <aside class="hero-skills">
 
-    <div class="expertise-item">
-        <div class="expertise-number">01.</div>
-        <h3>Software & Cloud</h3>
-        <p>C# / .NET, ASP.NET Core, Azure, Python</p>
-    </div>
+            <h2>What I Work With</h2>
 
-    <div class="expertise-item">
-        <div class="expertise-number">02.</div>
-        <h3>Artificial Intelligence</h3>
-        <p>Azure AI Foundry, OpenAI, RAG, Agents, MCP</p>
-    </div>
+            <div class="expertise-item">
+                <div class="expertise-number">01.</div>
+                <h3>Software & Cloud</h3>
+                <p>C# / .NET, ASP.NET Core, Azure, Python</p>
+            </div>
 
-    <div class="expertise-item">
-        <div class="expertise-number">03.</div>
-        <h3>Healthcare Systems</h3>
-        <p>HL7, FHIR, DICOM, RIS/PACS, Epic</p>
-    </div>
+            <div class="expertise-item">
+                <div class="expertise-number">02.</div>
+                <h3>Artificial Intelligence</h3>
+                <p>Azure AI Foundry, OpenAI, RAG, Agents, MCP</p>
+            </div>
 
-</aside>
+            <div class="expertise-item">
+                <div class="expertise-number">03.</div>
+                <h3>Healthcare Systems</h3>
+                <p>HL7, FHIR, DICOM, RIS/PACS, Epic</p>
+            </div>
 
-
+        </aside>
 
     </div>
 </section>
 
-
 <main class="container">
 
-    <!-- ABOUT -->
+    <!-- ======================================
+         PROFESSIONAL SUMMARY
+    ======================================= -->
 
     <section class="section" id="about">
 
@@ -568,7 +939,9 @@ footer { padding: 24px 0 32px; color: #8290a2; text-align: center; font-size: 11
 
     </section>
 
-    <!-- EXPERIENCE -->
+    <!-- ======================================
+         PROFESSIONAL EXPERIENCE
+    ======================================= -->
 
     <section class="section" id="experience">
 
@@ -589,25 +962,35 @@ footer { padding: 24px 0 32px; color: #8290a2; text-align: center; font-size: 11
                 </p>
 
                 <ul>
-                    <li>Develop and maintain enterprise healthcare
-                    applications supporting clinical workflows,
-                    patient management, scheduling and reporting.</li>
+                    <li>
+                        Develop and maintain enterprise healthcare
+                        applications supporting clinical workflows,
+                        patient management, scheduling and reporting.
+                    </li>
 
-                    <li>Build and maintain HL7 interfaces including
-                    ADT, ORM and ORU integrations with Epic,
-                    RIS/PACS and DICOM systems.</li>
+                    <li>
+                        Build and maintain HL7 interfaces including
+                        ADT, ORM and ORU integrations with Epic,
+                        RIS/PACS and DICOM systems.
+                    </li>
 
-                    <li>Design and develop backend services,
-                    REST APIs and application components using
-                    C#, .NET and SQL Server.</li>
+                    <li>
+                        Design and develop backend services,
+                        REST APIs and application components using
+                        C#, .NET and SQL Server.
+                    </li>
 
-                    <li>Integrate enterprise systems including
-                    Active Directory, Dragon Medical speech
-                    recognition and document workflows.</li>
+                    <li>
+                        Integrate enterprise systems including
+                        Active Directory, Dragon Medical speech
+                        recognition and document workflows.
+                    </li>
 
-                    <li>Contribute to deployment automation,
-                    application testing, troubleshooting
-                    and production support.</li>
+                    <li>
+                        Contribute to deployment automation,
+                        application testing, troubleshooting
+                        and production support.
+                    </li>
                 </ul>
 
             </article>
@@ -622,18 +1005,26 @@ footer { padding: 24px 0 32px; color: #8290a2; text-align: center; font-size: 11
                 </p>
 
                 <ul>
-                    <li>Developed business applications and REST
-                    APIs using C#, ASP.NET, Angular and SQL Server.</li>
+                    <li>
+                        Developed business applications and REST
+                        APIs using C#, ASP.NET, Angular and SQL Server.
+                    </li>
 
-                    <li>Designed an SMS intake and triage solution
-                    for the iCarol platform using Twilio.</li>
+                    <li>
+                        Designed an SMS intake and triage solution
+                        for the iCarol platform using Twilio.
+                    </li>
 
-                    <li>Implemented contact management, crisis
-                    intervention, referral and case management
-                    functionality.</li>
+                    <li>
+                        Implemented contact management, crisis
+                        intervention, referral and case management
+                        functionality.
+                    </li>
 
-                    <li>Supported application testing, deployments
-                    and production issue resolution.</li>
+                    <li>
+                        Supported application testing, deployments
+                        and production issue resolution.
+                    </li>
                 </ul>
 
             </article>
@@ -647,11 +1038,15 @@ footer { padding: 24px 0 32px; color: #8290a2; text-align: center; font-size: 11
                 </p>
 
                 <ul>
-                    <li>Developed SharePoint portals, workflows,
-                    custom forms and ASP.NET web parts.</li>
+                    <li>
+                        Developed SharePoint portals, workflows,
+                        custom forms and ASP.NET web parts.
+                    </li>
 
-                    <li>Automated administrative processes using
-                    PowerShell and supported SQL Server databases.</li>
+                    <li>
+                        Automated administrative processes using
+                        PowerShell and supported SQL Server databases.
+                    </li>
                 </ul>
 
             </article>
@@ -660,118 +1055,153 @@ footer { padding: 24px 0 32px; color: #8290a2; text-align: center; font-size: 11
 
     </section>
 
-   
+    <!-- ======================================
+         AI DEVELOPMENT
+    ======================================= -->
 
+    <section class="section" id="ai-projects">
 
-<!-- AI PROJECTS -->
+        <div class="section-heading">
+            <h2>AI Development</h2>
+            <p>Intelligent applications and AI-powered solutions</p>
+        </div>
 
-<section class="section" id="ai-projects">
+        <ul class="project-list">
+            <li>
+                Generative AI applications and intelligent agents
+                using Azure AI Foundry.
+            </li>
 
-    <div class="section-heading">
-        <h2>AI Development</h2>
-    </div>
+            <li>
+                AI agent tool integration using MCP, function calling
+                and external APIs.
+            </li>
 
-    <ul class="project-list">
-        <li>Generative AI applications and intelligent agents using Azure AI Foundry</li>
-        <li>AI agent tool integration using MCP, function calling and external APIs</li>
-        <li>RAG pipelines with embeddings, vector/hybrid search and Azure AI Search</li>
-        <li>Hands-on solutions using Azure AI for computer vision, text analysis and information extraction</li>
-    </ul>
+            <li>
+                RAG pipelines with embeddings, vector/hybrid search
+                and Azure AI Search.
+            </li>
 
-</section>
+            <li>
+                Hands-on solutions using Azure AI for computer vision,
+                text analysis and information extraction.
+            </li>
+        </ul>
 
+    </section>
 
-<!-- SOFTWARE PROJECTS -->
+    <!-- ======================================
+         ENTERPRISE PROJECTS
+    ======================================= -->
 
-<section class="section" id="software-projects">
+    <section class="section" id="enterprise-projects">
 
-    <div class="section-heading">
-        <h2>Enterprise Projects</h2>
-    </div>
+        <div class="section-heading">
+            <h2>Enterprise Projects</h2>
+            <p>Selected engineering and integration solutions</p>
+        </div>
 
-  
-<!-- SELECTED ENTERPRISE PROJECTS -->
+        <ul class="project-list">
 
-<section class="section" id="enterprise-projects">
+            <li>
+                <strong>Coral – Enterprise Healthcare Application:</strong>
+                Developed and enhanced clinical application workflows
+                covering patient management, scheduling, requisitions,
+                waitlists, document management and clinical reporting.
+            </li>
 
+            <li>
+                <strong>HL7 & Epic Healthcare Integration:</strong>
+                Developed and supported HL7 messaging workflows
+                (ADT, ORM, ORU, OBX, PD), enabling clinical data exchange
+                and interoperability between Coral and Epic.
+            </li>
 
-    <ul class="project-list">
+            <li>
+                <strong>Application Deployment Automation:</strong>
+                Enhanced AppLife Update and CI/CD workflows to automate
+                application builds, releases and software updates across
+                enterprise workstations using GitLab and Jenkins.
+            </li>
 
-        <li>
-            <strong>Coral – Enterprise Healthcare Application:</strong>
-            Developed and enhanced clinical application workflows covering patient management, scheduling, requisitions, waitlists, document management and clinical reporting.
-        </li>
+            <li>
+                <strong>Clinical SDK Integration:</strong>
+                Integrated and upgraded Dragon Medical SpeechKit
+                for clinical dictation and DYMO SDK for automated
+                label printing.
+            </li>
 
-        <li>
-            <strong>HL7 & Epic Healthcare Integration:</strong>
-            Developed and supported HL7 messaging workflows (ADT, ORM, ORU, OBX, PD), enabling clinical data exchange and interoperability between Coral and Epic.
-        </li>
+            <li>
+                <strong>ICAROL SMS Intake & Triage:</strong>
+                Designed and developed an automated SMS-based
+                engagement and triage solution using Twilio APIs,
+                enabling users to access appropriate support services
+                through text messaging.
+            </li>
 
-        <li>
-            <strong>Application Deployment Automation:</strong>
-            Enhanced AppLife Update and CI/CD workflows to automate application builds, releases and software updates across enterprise workstations using GitLab and Jenkins.
-        </li>
+            <li>
+                <strong>Enterprise Contact Centre & Referral Solutions:</strong>
+                Developed business application features supporting
+                contact management, crisis intervention, information
+                and referral services, and case management.
+            </li>
 
-        <li>
-            <strong>Clinical SDK Integration:</strong>
-            Integrated and upgraded Dragon Medical SpeechKit for clinical dictation and DYMO SDK for automated label printing.
-        </li>
+            <li>
+                <strong>SharePoint Enterprise Solutions:</strong>
+                Developed enterprise portals, custom web parts,
+                business workflows, InfoPath forms and document
+                management solutions.
+            </li>
 
-        <li>
-            <strong>ICAROL SMS Intake & Triage:</strong>
-            Designed and developed an automated SMS-based engagement and triage solution using Twilio APIs, enabling users to access appropriate support services through text messaging.
-        </li>
+        </ul>
 
-        <li>
-            <strong>Enterprise Contact Centre & Referral Solutions:</strong>
-            Developed business application features supporting contact management, crisis intervention, information and referral services, and case management.
-        </li>
-
-        <li>
-            <strong>SharePoint Enterprise Solutions:</strong>
-            Developed enterprise portals, custom web parts, business workflows, InfoPath forms and document management solutions.
-        </li>
-
-    </ul>
-
-</section>
-
-
-    <p style="margin-top:18px;font-size:13px">
-        <a href="https://github.com/syed-apps"
-           target="_blank" rel="noopener"
-           style="color:var(--blue);font-weight:600">
+        <a class="project-link"
+           href="https://github.com/syed-apps"
+           target="_blank"
+           rel="noopener">
             Explore GitHub Projects →
         </a>
-    </p>
 
-</section>
-```
+    </section>
 
-    <!-- CERTIFICATIONS -->
+    <!-- ======================================
+         CERTIFICATION SUMMARY
+    ======================================= -->
 
-    <section class="section" id="certifications">
+    <section class="section" id="certification-summary">
 
-    <div class="section-heading">
-        <h3>Certifications</h3>
-    </div>
+        <div class="section-heading">
+            <h2>Professional Certifications</h2>
+            <p>Microsoft technology and AI credentials</p>
+        </div>
 
-    <ul class="simple-list">
-        <li>
-            <strong>Microsoft Certified: Azure AI Apps and Agents Developer Associate</strong>
-        </li>
-        <li>
-            <strong>Microsoft Certified Solutions Developer (MCSD)</strong>
-        </li>
+        <ul class="simple-list">
 
-        <li>
-            <strong>Microsoft Certified Solutions Expert (MCSE)</strong>
-        </li>
-    </ul>
+            <li>
+                <strong>
+                    Microsoft Certified: Azure AI Apps and Agents Developer Associate
+                </strong>
+            </li>
 
-</section>
+            <li>
+                <strong>
+                    Microsoft Certified Solutions Developer (MCSD)
+                </strong>
+            </li>
 
-    <!-- EDUCATION -->
+            <li>
+                <strong>
+                    Microsoft Certified Solutions Expert (MCSE)
+                </strong>
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- ======================================
+         EDUCATION
+    ======================================= -->
 
     <section class="section" id="education">
 
@@ -801,10 +1231,12 @@ footer { padding: 24px 0 32px; color: #8290a2; text-align: center; font-size: 11
 
     </section>
 
-   <!-- SKILLS -->
+    <!-- ======================================
+         TECHNICAL EXPERTISE
+    ======================================= -->
 
     <section class="section" id="skills">
-        
+
         <div class="section-heading">
             <h2>Technical Expertise</h2>
             <p>Technologies and engineering capabilities</p>
@@ -893,127 +1325,176 @@ footer { padding: 24px 0 32px; color: #8290a2; text-align: center; font-size: 11
 
     </section>
 
-    
-   
+    <!-- ======================================
+         CERTIFICATIONS & ACHIEVEMENTS
+    ======================================= -->
 
-    
-<section id="certifications" class="certifications-section">
+    <section id="certifications" class="certifications-section">
 
-    <div class="section-heading">
-        <h2>Certifications & Achievements</h2>
-         
-    </div>
+        <div class="section-heading">
+            <h2>Certifications &amp; Achievements</h2>
+            <p>Professional learning and technical credentials</p>
+        </div>
 
-    <div class="certificates-grid">
+        <div class="certificates-grid">
 
-        <div class="certificate-card">
-            <h3>Machine Learning Certificate</h3>
-            <iframe src="/certifications/Machine-Learning.pdf"
+            <div class="certificate-card">
+                <h3>Machine Learning Certificate</h3>
+                <iframe
+                    src="/certifications/Machine-Learning.pdf"
                     title="Machine Learning Certificate"
-                    loading="lazy"></iframe>
-        </div>
+                    loading="lazy">
+                </iframe>
+            </div>
 
-        <div class="certificate-card">
-            <h3>Developing Generative Artificial Intelligence Solutions</h3>
-            <iframe src="/certifications/4.pdf"
-                    title="AWS AI Practitioner"
-                    loading="lazy"></iframe>
-        </div>
+            <div class="certificate-card">
+                <h3>Developing Generative Artificial Intelligence Solutions</h3>
+                <iframe
+                    src="/certifications/4.pdf"
+                    title="Developing Generative Artificial Intelligence Solutions"
+                    loading="lazy">
+                </iframe>
+            </div>
 
-        <div class="certificate-card">
-            <h3>Certificate 03</h3>
-            <iframe src="/certifications/5.pdf"
+            <div class="certificate-card">
+                <h3>Certificate 03</h3>
+                <iframe
+                    src="/certifications/5.pdf"
                     title="Certificate 03"
-                    loading="lazy"></iframe>
-        </div>
+                    loading="lazy">
+                </iframe>
+            </div>
 
-        <div class="certificate-card">
-            <h3>Certificate 04</h3>
-            <iframe src="/certifications/6.pdf"
+            <div class="certificate-card">
+                <h3>Certificate 04</h3>
+                <iframe
+                    src="/certifications/6.pdf"
                     title="Certificate 04"
-                    loading="lazy"></iframe>
-        </div>
+                    loading="lazy">
+                </iframe>
+            </div>
 
-        <div class="certificate-card">
-            <h3>Certificate 05</h3>
-            <iframe src="/certifications/7.pdf"
+            <div class="certificate-card">
+                <h3>Certificate 05</h3>
+                <iframe
+                    src="/certifications/7.pdf"
                     title="Certificate 05"
-                    loading="lazy"></iframe>
-        </div>
+                    loading="lazy">
+                </iframe>
+            </div>
 
-        <div class="certificate-card">
-            <h3>Certificate 06</h3>
-            <iframe src="/certifications/8.pdf"
+            <div class="certificate-card">
+                <h3>Certificate 06</h3>
+                <iframe
+                    src="/certifications/8.pdf"
                     title="Certificate 06"
-                    loading="lazy"></iframe>
-        </div>
+                    loading="lazy">
+                </iframe>
+            </div>
 
-        
-
-        <div class="certificate-card">
-            <h3>Certificate 08</h3>
-            <iframe src="/certifications/10.pdf"
+            <div class="certificate-card">
+                <h3>Certificate 08</h3>
+                <iframe
+                    src="/certifications/10.pdf"
                     title="Certificate 08"
-                    loading="lazy"></iframe>
-        </div>
+                    loading="lazy">
+                </iframe>
+            </div>
 
-        <div class="certificate-card">
-            <h4>Certificate 09</h4>
-            <iframe src="/certifications/11.pdf"
+            <div class="certificate-card">
+                <h3>Certificate 09</h3>
+                <iframe
+                    src="/certifications/11.pdf"
                     title="Certificate 09"
-                    loading="lazy"></iframe>
-        </div>
+                    loading="lazy">
+                </iframe>
+            </div>
 
-        <div class="certificate-card">
-            <h4>Certificate 10</h4>
-            <iframe src="/certifications/12.pdf"
+            <div class="certificate-card">
+                <h3>Certificate 10</h3>
+                <iframe
+                    src="/certifications/12.pdf"
                     title="Certificate 10"
-                    loading="lazy"></iframe>
+                    loading="lazy">
+                </iframe>
+            </div>
+
+            <div class="certificate-card">
+                <h3>Developing Generative AI Solution</h3>
+                <iframe
+                    src="/certifications/Developing Generative AI Solution.pdf"
+                    title="Developing Generative AI Solution"
+                    loading="lazy">
+                </iframe>
+            </div>
+
+            <div class="certificate-card">
+                <h3>AWS Technical Essentials</h3>
+                <iframe
+                    src="/certifications/AWS-Technical-Essentials.pdf"
+                    title="AWS Technical Essentials"
+                    loading="lazy">
+                </iframe>
+            </div>
+
+            <div class="certificate-card">
+                <h3>Microsoft Certified Solutions Developer – .NET (2016)</h3>
+                <iframe
+                    src="/certifications/MS/Microsoft-Certified-Solution-Developer.pdf"
+                    title="Microsoft Certified Solutions Developer"
+                    loading="lazy">
+                </iframe>
+            </div>
+
+            <div class="certificate-card">
+                <h3>Microsoft Certified Solutions Expert – SharePoint</h3>
+                <iframe
+                    src="/certifications/MS/Microsoft Certified Solutions Expert - SharePoint.pdf"
+                    title="Microsoft Certified Solutions Expert SharePoint"
+                    loading="lazy">
+                </iframe>
+            </div>
+
         </div>
 
-         
+    </section>
 
-        <div class="certificate-card">
-            <h4>Developing Generative AI Solution</h4>
-            <iframe src="/certifications/Developing Generative AI Solution.pdf"
-                    title="Certificate 12"
-                    loading="lazy"></iframe>
+    <!-- ======================================
+         CONTACT
+    ======================================= -->
+
+    <section class="contact" id="contact">
+
+        <h2>Let's Connect</h2>
+
+        <p>
+            Interested in software engineering, enterprise application
+            development, healthcare technology and Generative AI.
+        </p>
+
+        <div class="contact-links">
+
+            <a href="https://github.com/syed-apps"
+               target="_blank"
+               rel="noopener">
+                GitHub
+            </a>
+
+            <a href="https://syed-apps.github.io/"
+               target="_blank"
+               rel="noopener">
+                Portfolio
+            </a>
+
         </div>
 
-        <div class="certificate-card">
-            <h4> AWS-Technical-Essentials.pdf</h4>
-            <iframe src="/certifications/AWS-Technical-Essentials.pdf"
-                    title="Certificate 13"
-                    loading="lazy"></iframe>
-        </div>
-
-       
-
-          <div class="certificate-card">
-            <h5> Microsoft Certified Solution-Developer - (.NET @ 2016)</h5>
-            <iframe src="/certifications/MS/Microsoft-Certified-Solution-Developer.pdf"
-                    title="Microsoft-Certified-Solution-Developer"
-                    loading="lazy"></iframe>
-        </div>
-
-         
-        <div class="certificate-card">
-            <h4> Microsoft® Certified Solutions Expert - (SharePoint) </h4>
-            <iframe src="/certifications/MS/Microsoft Certified Solutions Expert - SharePoint.pdf"
-                    title="Certificate 13"
-                    loading="lazy"></iframe>
-        </div>
-      
-
-         
-
-    </div>
-
-</section>
-        
-    
+    </section>
 
 </main>
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
 
 <footer>
     <div class="container">
